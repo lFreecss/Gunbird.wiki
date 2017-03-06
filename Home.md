@@ -1,6 +1,6 @@
 # **Ratkid Studio TM: Gunbird**
 ## **Game Title**
-![](http://vignette1.wikia.nocookie.net/fictionalcrossover/images/7/73/Gunbird_logo.png/revision/latest?cb=20150407124404)
+![](http://www.peacefuldeath.net/gunbird/logo1_big.jpg)
 _Gunbird logo_
 ## **Game Description**
 Gunbird is a shoot'em up game released in Japanese arcades in 1994 by Psikyo. Latero, it was included in the video game consoles Sega Saturn, Play Station and the PC platform Steam. It was included in the Gunbird Special Edition which collects first and second Gunbird editions. Out of Japan, the game was re-named to Mobile Light Force.
