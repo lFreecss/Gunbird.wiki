@@ -8,3 +8,6 @@ Gunbird is a shoot'em up game released in Japanese arcades in 1994 by Psikyo. La
 The game consists of getting the four parts of a magic mirror that gives a single desire to whom obtains it. The game is divided in seven vertical scrolling stages. Four of them are focused on collecting mirror parts and the last three on arriving to the temple. It has two levels of diffculty. This way, when you finish the story, it restarts to the first stage with a higher level of difficulty.
 
 ![](https://4.bp.blogspot.com/-Zw5PpwimGAE/VsjZd0S0alI/AAAAAAAABDc/4V6cj9jXbYU/s1600/gunbird.gif)
+## **Members**
+_**Management**: David Valdivia_
+* [**Github**:](https://github.com/AwesomeSuitGuy)
