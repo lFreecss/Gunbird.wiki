@@ -11,3 +11,9 @@ The game consists of getting the four parts of a magic mirror that gives a singl
 ## **Members**
 _**Management**: David Valdivia_
 * **Github**: [AwesomeSuitGuy](https://github.com/AwesomeSuitGuy)
+_**Art/Design**: David Varela_
+* **Github**: [lFreecss](https://github.com/lFreecss)
+_**Code**: Adrià Gironès_
+* **Github**: [adrineko98](https://github.com/adrineko98)
+_**Management**: Victor Tirado_
+* **Github**: [VictorTirado](https://github.com/VictorTirado)
