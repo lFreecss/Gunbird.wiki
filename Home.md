@@ -10,4 +10,4 @@ The game consists of getting the four parts of a magic mirror that gives a singl
 ![](https://4.bp.blogspot.com/-Zw5PpwimGAE/VsjZd0S0alI/AAAAAAAABDc/4V6cj9jXbYU/s1600/gunbird.gif)
 ## **Members**
 _**Management**: David Valdivia_
-* **Github**: [**AwesomeSuitGuy:](https://github.com/AwesomeSuitGuy)
+* **Github**: [AwesomeSuitGuy](https://github.com/AwesomeSuitGuy)
