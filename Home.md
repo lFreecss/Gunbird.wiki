@@ -18,5 +18,5 @@ _**Art/Design**: David Varela_
 _**Code**: Adrià Gironès_
 * **Github**: [adrineko98](https://github.com/adrineko98)
 
-_**Management**: Victor Tirado_
+_**QA**: Victor Tirado_
 * **Github**: [VictorTirado](https://github.com/VictorTirado)
