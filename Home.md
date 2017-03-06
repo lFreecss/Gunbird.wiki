@@ -23,3 +23,7 @@ _**QA**: Victor Tirado_
 
 ## **Index**
 [General Analysis](https://github.com/lFreecss/Gunbird/wiki/General-Analysis)
+[Design](https://github.com/lFreecss/Gunbird/wiki/Design)
+[UI](https://github.com/lFreecss/Gunbird/wiki/UI)
+[Audio](https://github.com/lFreecss/Gunbird/wiki/Audio)
+[Art](https://github.com/lFreecss/Gunbird/wiki/Art)
