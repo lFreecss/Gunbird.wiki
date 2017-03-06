@@ -20,5 +20,6 @@ _**Code**: Adrià Gironès_
 
 _**QA**: Victor Tirado_
 * **Github**: [VictorTirado](https://github.com/VictorTirado)
+
 ## **Index**
 [General Analysis](https://github.com/lFreecss/Gunbird/wiki/General-Analysis)
