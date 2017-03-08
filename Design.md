@@ -48,18 +48,21 @@ The plotline consists about the main characters obtaining the magic mirror with 
 
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
-## Ending 1
+### Ending 1
 If the player choses "Make me smarter", Atler, the genie, gives Ash the ability to control his hair at will.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-5.png)
-## Ending 2
+![](http://http://www.vgmuseum.com/end/arcade/b/gbash1-8.png)
+### Ending 2
 If the player choses "Meet a beautiful woman", the genie transforms himself into a woman to mate with Ash.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-1.png)
+![](http://http://www.vgmuseum.com/end/arcade/b/gbash2-6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-7.png)
 
-
+##Marion's endings
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-choice.png)
 ## Ending 3
 ## Ending 4
 ## Ending 5
