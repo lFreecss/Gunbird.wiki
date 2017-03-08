@@ -63,8 +63,13 @@ If the player choses "Meet a beautiful woman", the genie transforms himself into
 
 ##Marion's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-choice.png)
-## Ending 3
-## Ending 4
+### Ending 3
+If the player choses "Make a wish", the genie grants Marion the wish to become the greatest magician ever.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-2.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-9.png)
+### Ending 4
 ## Ending 5
 ## Ending 6
 ## Ending 7
