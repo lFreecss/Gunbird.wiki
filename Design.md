@@ -75,8 +75,21 @@ If the player chooses "Let Bunny make a wish", the bunny becomes the king of the
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-9.png)
-## Ending 5
-## Ending 6
+
+##Valnus' endings
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-choice.png)
+### Ending 5
+If the player chooses "Obey the army's command", the Imperial Russia takes over the world with the help of robots.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus1-1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus1-2.png)
+
+### Ending 6
+If the player chooses "Make a wish", Valnus becomes a human being and has a happy life for the rest of his existance.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-3.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-4.png)
 ## Ending 7
 ## Ending 8
 ## Ending 9
