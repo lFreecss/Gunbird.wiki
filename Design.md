@@ -17,7 +17,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="100" height="100"/></td>
 <td>Marion</td>
-<td>Marion is a 13 year old English Witch. She has a pet bunny whose sometimes abused by Marion, using him as a weapon. She uses a broom to fly and shoots lasers and homing stars at her enemies. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka</td>
+<td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by Marion, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka.</td>
 </tr>
 
 <tr>
@@ -29,7 +29,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="marion" width="100" height="100"/></td>
 <td>Yuan Nang</td>
-<td>Info</td>
+<td>Yuan Nang She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
