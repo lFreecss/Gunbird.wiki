@@ -43,3 +43,7 @@ The game's plotline is diferent with every character of the game and there are t
 
 
 # **Gameplay**
+
+
+(John) Fonts:
+http://www.hardcoregaming101.net/gunbird/gunbird.htm
