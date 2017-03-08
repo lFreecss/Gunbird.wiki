@@ -50,6 +50,8 @@ The plotline consists about the main characters obtaining the magic mirror with 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-5.png)
 ## Ending 2
+![](http://www.vgmuseum.com/end/arcade/b/gbash2-1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash2-7.png)
 ## Ending 3
 ## Ending 4
 ## Ending 5
