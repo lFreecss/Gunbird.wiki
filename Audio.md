@@ -87,19 +87,50 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-067: When Ash uses the bombs of the Special Attack and touch the ground.
 * gunbird-068: When an enemy receives a shot of the character.
 * gunbird-069: Explosion 01
-* gunbird-069: Explosion 02
-* gunbird-069: Explosion 03
-* gunbird-069: Explosion 04
-* gunbird-069: Explosion 05
-* gunbird-069: Explosion 06
-* gunbird-069: Explosion 07
-* gunbird-069: Explosion 08
-* gunbird-069: Explosion 09
-* gunbird-069: Explosion 10
-* gunbird-069: Explosion 11
-* gunbird-069: Explosion 12
-* gunbird-069: Explosion 13
-* gunbird-069: Explosion 14
-* gunbird-069: Explosion 15
-* gunbird-069: Explosion 16
-* gunbird-069: Explosion 17
+* gunbird-070: Explosion 02
+* gunbird-071: Explosion 03
+* gunbird-072: Explosion 04
+* gunbird-073: Explosion 05
+* gunbird-074: Explosion 06
+* gunbird-075: Explosion 07
+* gunbird-076: Explosion 08
+* gunbird-077: Explosion 09
+* gunbird-078: Explosion 10
+* gunbird-079: Explosion 11
+* gunbird-080: Explosion 12
+* gunbird-081: Explosion 13
+* gunbird-082: Explosion 14
+* gunbird-083: Explosion 15
+* gunbird-084: Explosion 16
+* gunbird-085: Explosion 17
+* gunbird-086: Train chimney
+* gunbird-087: Train in motion 01
+* gunbird-088: Train in motion 02
+* gunbird-089: Train in motion 03
+* gunbird-090: Train in motion 04
+* gunbird-091: Train in motion 05
+* gunbird-092: The roof of the train opens
+* gunbird-093: Robot in motion 01
+* gunbird-094: Robot in motion 02
+* gunbird-095: Robot in motion 03
+* gunbird-096: Robot in motion 04
+* gunbird-097: Robot in motion 05
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
+* gunbird-098: Unknown
