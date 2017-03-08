@@ -85,13 +85,26 @@ If the player chooses "Obey the army's command", the Imperial Russia takes over 
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus1-2.png)
 
 ### Ending 6
-If the player chooses "Make a wish", Valnus becomes a human being and has a happy life for the rest of his existance.
+If the player chooses "Make a wish", Valnus becomes a human being and has a happy life for the rest of his existence.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-4.png)
-## Ending 7
-## Ending 8
+
+##Yuan Nang's endings
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-choice.png)
+### Ending 7
+If the player chooses to stop fighting the genie, Atler becomes Yuan Nang's follower.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-b1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang1-1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang1-4.png)
+### Ending 8
+If the player chooses to keep on fighting, the genie dies and Yuan Nang is forced to become the new genie.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-2.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-3.png)
 ## Ending 9
 ## Ending 10
 ## Ending 11
