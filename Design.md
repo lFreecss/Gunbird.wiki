@@ -26,11 +26,13 @@ The game's plotline is diferent with every character of the game and there are t
 <td>Info</td>
 </tr>
 
+<tr>
 <td>Foto Yuan Nang</td>
 <td>Yuan Nang</td>
 <td>Info</td>
 </tr>
 
+<tr>
 <td>Foto Tetsu</td>
 <td>Tetsu</td>
 <td>Info</td>
