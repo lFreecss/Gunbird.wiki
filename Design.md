@@ -7,8 +7,9 @@ The game's plotline is diferent with every character of the game and there are t
 <td>Information</td>
 </tr>
 <tr>
-<td>Foto</td>
-<td>Foto</td>
+<td>Foto Ash</td>
+<td>Ash</td>
+<td>Info</td>
 </tr>
 
 # **Analysis of each level**
