@@ -1,5 +1,5 @@
-# **Narrative Structure**
-The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there is also alternative plotlines with every combination of two characters.
+# **Playable Characters**
+Gunbird has five diferent playable characters with their own abilities, motivations and personality.
 
 <table>
 <tr>
@@ -38,6 +38,9 @@ The game's plotline is diferent with every character of the game and there are t
 <td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
 </tr>
 </table>
+
+# **Narrative Structure**
+The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there is also alternative plotlines with every combination of two characters.
 
 # **Analysis of each level**
 
