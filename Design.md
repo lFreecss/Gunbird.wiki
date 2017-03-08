@@ -23,7 +23,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="marion" width="100" height="100"/></td>
 <td>Valnus</td>
-<td>Valnus is a robot that works for Communist Russia. He can shoot lasers and missiles and has a short range punch for his charged shot and his bomb is a gigantic laser. Valnus has some of the best firepower in the game. He is voiced by Kazuya Tatekabe.</td>
+<td>Valnus is a robot that works for Communist Russia and was made six months before the acts of gunbird take place. He can shoot lasers and missiles and has a short range punch for his charged shot and his bomb is a gigantic laser. Valnus has some of the best firepower in the game. He is voiced by Kazuya Tatekabe.</td>
 </tr>
 
 <tr>
