@@ -29,13 +29,13 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="marion" width="100" height="100"/></td>
 <td>Yuan Nang</td>
-<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical chinese tale, "Journey to the West". She extens her staff as her charged shot ang uses swords as her sub-weapon. Her bomb are a lot of shadow replicas of herself that fill up all the screen. Because of her raw power, she is a very good character for new players. She is voiced by Naoko Matsui.</td>
+<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot ang uses swords as her sub-weapon. Her bomb are a lot of shadow replicas of herself that fill up all the screen. Because of her raw power, she is a very good character for new players. She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="marion" width="100" height="100"/></td>
 <td>Tetsu</td>
-<td>Info</td>
+<td>OMG Tetsu is old and gay and is very cheto lmaoooooooo.</td>
 </tr>
 </table>
 
