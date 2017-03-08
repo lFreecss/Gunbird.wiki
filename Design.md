@@ -17,13 +17,13 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="100" height="100"/></td>
 <td>Marion</td>
-<td>Marion is a 13 year old English Witch. She has a pet bunny whose sometimes abused by Marion. She uses a broom to fly and shoots homing stars as her charged shot. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka</td>
+<td>Marion is a 13 year old English Witch. She has a pet bunny whose sometimes abused by Marion, using him as a weapon. She uses a broom to fly and shoots lasers and homing stars at her enemies. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka</td>
 </tr>
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="marion" width="100" height="100"/></td>
 <td>Valnus</td>
-<td>Info</td>
+<td>Valnus is a robot that works for Communist Russia. He can shoot lasers and missiles and has a short range punch for his charged shot and his bomb is a gigantic laser. Valnus has some of the best firepower in the game. He is voiced by Kazuya Tatekabe.</td>
 </tr>
 
 <tr>
