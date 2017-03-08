@@ -15,7 +15,7 @@ The game's plotline is diferent with every character of the game and there are t
 </tr>
 
 <tr>
-<td>Foto Marion</td>
+<td>![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)</td>
 <td>Marion</td>
 <td>Info</td>
 </tr>
