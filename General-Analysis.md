@@ -9,7 +9,7 @@ As we mentioned in our presentation page, Gunbird is a vertical scrolling shoot'
 _Gunbird: Ash plays_
 
 ## **_Similar Games_**
-The shoot'em up games began in 1961 with Spacewar developed by Steve Russell, the first shooter that consists in a fight between two spaceships. In 1978 
+The shoot'em up games began in 1961 with Spacewar developed by Steve Russell, the first shooter that consists in a fight between two spaceships.  In 1978 
 A finales de los 60, bill pits, galaxy wars (recreativa)
 ## **_Market Positioning_**
 # **Technical Profile**
