@@ -120,7 +120,15 @@ If the player chooses "Wish for something special", Tetsu wishes to have a young
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-8.png)
-## Ending 11
+
+### Ending 11
+In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to become Ash's girlfriend, but he isn't interested, as he only likes little girls.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash3.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash11.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
+
 ## Ending 12
 ## Ending 13
 ## Ending 14
