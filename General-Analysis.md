@@ -14,3 +14,5 @@ A finales de los 60, bill pits, galaxy wars (recreativa)
 ## **_Market Positioning_**
 # **Technical Profile**
 # **History of the game**
+![](http://www.mobygames.com/images/i/17/42/924892.png)
+_Psikyo logo_
