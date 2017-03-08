@@ -67,25 +67,25 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-049: _Ganbado!_ 
 
 **Effects**
-* gunbird-050: Change character on the Character Selection screen.
-* gunbird-051: When a character catches a Coin.
-* gunbird-052: When a character catches a Bomb. 
-* gunbird-053: Character gets a Extra Life.
-* gunbird-054: The character collides against an enemy.
-* gunbird-055: Shooting sound of Marion.
-* gunbird-056: Shooting sound of Yung Yang.
-* gunbird-057: Shooting sound of Valnus.
-* gunbird-058: Shooting sound of Tetsu.
-* gunbird-059: Shooting sound of Ash.
-* gunbird-060: Stars that Marion shoots (From Power Up Level 3).
-* gunbird-061: Swords that Yung Yang throws (From Power Up Level 3).
-* gunbird-062: Laser that Valnus shoots (From Power Up Level 3).
-* gunbird-063: Missiles that Tetsu fires (From Power Up Level 3).
-* gunbird-064: Waves that Ash shoots (From Power Up Level 3).
-* gunbird-065: When Yung Yang uses the clouds of the Special Attack.
-* gunbird-066: When Tetsu uses the bombs of the Special Attack and touch the ground.
-* gunbird-067: When Ash uses the bombs of the Special Attack and touch the ground.
-* gunbird-068: When an enemy receives a shot of the character.
+* gunbird-050: Change character on the Character Selection screen
+* gunbird-051: When a character catches a Coin
+* gunbird-052: When a character catches a Bomb
+* gunbird-053: Character gets a Extra Life
+* gunbird-054: The character collides against an enemy
+* gunbird-055: Shooting sound of Marion
+* gunbird-056: Shooting sound of Yung Yang
+* gunbird-057: Shooting sound of Valnus
+* gunbird-058: Shooting sound of Tetsu
+* gunbird-059: Shooting sound of Ash
+* gunbird-060: Stars that Marion shoots (From Power Up Level 3)
+* gunbird-061: Swords that Yung Yang throws (From Power Up Level 3)
+* gunbird-062: Laser that Valnus shoots (From Power Up Level 3)
+* gunbird-063: Missiles that Tetsu fires (From Power Up Level 3)
+* gunbird-064: Waves that Ash shoots (From Power Up Level 3)
+* gunbird-065: When Yung Yang uses the clouds of the Special Attack
+* gunbird-066: When Tetsu uses the bombs of the Special Attack and touch the ground
+* gunbird-067: When Ash uses the bombs of the Special Attack and touch the ground
+* gunbird-068: When an enemy receives a shot of the character
 * gunbird-069: Explosion 01
 * gunbird-070: Explosion 02
 * gunbird-071: Explosion 03
@@ -115,22 +115,22 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-095: Robot in motion 03
 * gunbird-096: Robot in motion 04
 * gunbird-097: Robot in motion 05
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
-* gunbird-098: Unknown
+* gunbird-098: Electricity in robots
+* gunbird-099: Roar of the Dragon
+* gunbird-100: Roar of Majin
+* gunbird-101: Unknown
+* gunbird-102: Unknown
+* gunbird-103: Unknown
+* gunbird-104: Unknown
+* gunbird-105: Unknown
+* gunbird-106: Unknown
+* gunbird-107: Unknown
+* gunbird-108: Unknown
+* gunbird-109: Unknown
+* gunbird-110: Unknown
+* gunbird-111: Unknown
+* gunbird-112: Unknown
+* gunbird-113: Unknown
+* gunbird-114: Unknown
+* gunbird-115: Unknown
+* gunbird-116: Unknown
