@@ -23,42 +23,42 @@
 
 When you choose this character on the Character Selection or during the game you die and start over:
 * gunbird-019 [Marion]: _Marion hasshin!_ (Also it sounds when you start the game)
-* gunbird-020 [Yung Yang]: _Omatuse arune!_
+* gunbird-020 [Yung Nang]: _Omatuse arune!_
 * gunbird-021 [Valnus]: _Valnus hasshin!_
 * gunbird-022 [Tetsu]: _Jijii kenzan!_
 * gunbird-023 [Ash]: _Let’s Go!_
 
 When the character catches a Power Up on the level:
 * gunbird-024 [Marion]: _Power Up!_ 
-* gunbird-025 [Yung Yang]: _Power Up!_
+* gunbird-025 [Yung Nang]: _Power Up!_
 * gunbird-026 [Valnus]: _Power Up nari!_
 * gunbird-027 [Tetsu]: _Power Up dei!_
 * gunbird-028 [Ash]: _Power Up da!_
 
 When the character reaches the limit of his Power Up (level 4):
 * gunbird-029 [Marion]: _Oomouke!_ 
-* gunbird-030 [Yung Yang]: _Manzoku aru!_
+* gunbird-030 [Yung Nang]: _Manzoku aru!_
 * gunbird-031 [Valnus]: _Hahhahhaha!_
 * gunbird-032 [Tetsu]: _Jijii kangeki!_
 * gunbird-033 [Ash]: _Iizo!_
 
 When the character uses his special attack (Bomb):
 * gunbird-034 [Marion]: _Wind shaver!_ 
-* gunbird-035 [Yung Yang]: _Bunshiin!_
+* gunbird-035 [Yung Nang]: _Bunshiin!_
 * gunbird-036 [Valnus]: _Valnus baster!_
 * gunbird-037 [Tetsu]: _Kuraiyagare!_
 * gunbird-038 [Ash]: _Bomber!_
 
 When the character dies during the game:
 * gunbird-039 [Marion]: _Waa!_ 
-* gunbird-040 [Yung Yang]: _Aaa!_
+* gunbird-040 [Yung Nang]: _Aaa!_
 * gunbird-041 [Valnus]: _Waa!_
 * gunbird-042 [Tetsu]: _Waa!_
 * gunbird-043 [Ash]: _Aaa!_
 
 These voice tracks have been found within the game file but have not been detected during the gameplay:
 * gunbird-044 [Marion]: _Ittekooi!_ 
-* gunbird-045 [Yung Yang]: _Yaa!_
+* gunbird-045 [Yung Nang]: _Yaa!_
 * gunbird-046 [Valnus]: _Roketto paanchi!_
 * gunbird-047 [Tetsu]: _Midareuchi dei!_
 * gunbird-048 [Ash]: _Hassha!_
@@ -73,16 +73,16 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-053: Character gets a Extra Life
 * gunbird-054: The character collides against an enemy
 * gunbird-055: Shooting sound of Marion
-* gunbird-056: Shooting sound of Yung Yang
+* gunbird-056: Shooting sound of Yung Nang
 * gunbird-057: Shooting sound of Valnus
 * gunbird-058: Shooting sound of Tetsu
 * gunbird-059: Shooting sound of Ash
 * gunbird-060: Stars that Marion shoots (From Power Up Level 3)
-* gunbird-061: Swords that Yung Yang throws (From Power Up Level 3)
+* gunbird-061: Swords that Yung Nang throws (From Power Up Level 3)
 * gunbird-062: Laser that Valnus shoots (From Power Up Level 3)
 * gunbird-063: Missiles that Tetsu fires (From Power Up Level 3)
 * gunbird-064: Waves that Ash shoots (From Power Up Level 3)
-* gunbird-065: When Yung Yang uses the clouds of the Special Attack
+* gunbird-065: When Yung Nang uses the clouds of the Special Attack
 * gunbird-066: When Tetsu uses the bombs of the Special Attack and touch the ground
 * gunbird-067: When Ash uses the bombs of the Special Attack and touch the ground
 * gunbird-068: When an enemy receives a shot of the character
