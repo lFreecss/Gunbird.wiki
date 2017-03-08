@@ -126,7 +126,7 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash7.png)
-
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash9.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash11.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
 
