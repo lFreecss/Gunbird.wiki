@@ -5,9 +5,8 @@ As we mentioned in our presentation page, Gunbird is a vertical scrolling shoot'
 
 _Gunbird: Ash plays_
 
-## **_Similar Games_**
 Making a brief reminder of the past of videogames, specifically shoot'em up, the shoot'em up games began in 1961 with the videogame called: **Spacewar**, developed by Steve Russel. The first shooter that consists in a fight between two spaceships. It was made in a computer and it used vector coordinates. In the late 60's, Bill Pitts created the first prototype of a gaming machine: the first recreative machine with the game **Galaxy wars**. Later, in 1987, was developed **Space Invaders**, considered the beginning of the genre shoot'em up despite the previous mentions.
-## **_Market Positioning_**
+
 # **Technical Profile**
 # **History of the game**
 ![](http://www.mobygames.com/images/i/17/42/924892.png)
