@@ -6,7 +6,7 @@ _Sega Saturn video game cover and recreative machine_
 As we mentioned in our presentation page, Gunbird is a vertical scrolling shoot'em up game released in **Japanese** arcades in 1994 by **Psikyo**. A more specific explanation, a vertical scrolling shoot'em up is a video game genre that scrolls the game in a single direction while the character you controlcan move around the screen. The character has to shoot all the enemies who try to kill him/her while he/she dodge the enemy attacks, the acquaintance "**_run and gun_**".
 ![](http://www.hardcoregaming101.net/gunbird/gunbird1-07.png)
 
-_Gunbird: Ash play_
+_Gunbird: Ash plays_
 
 ## **_Similar Games_**
 The shoot'em up games began in 1961 with Spacewar developed by Steve Russell, the first shooter that consists in a fight between two spaceships. In 1978 
