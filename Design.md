@@ -137,6 +137,13 @@ In the cooperative ending of Ash and Valnus, Ash wishes to become great adventur
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus9.png)
 ### Ending 13
+In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think for a while.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang3.png)
+
+![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang9.png)
 ### Ending 14
 ### Ending 15
 ### Ending 16
