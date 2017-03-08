@@ -1,4 +1,6 @@
-[Audio in WAV](https://github.com/lFreecss/Gunbird/tree/master/Audio%20WAV)
+In the following link you can find the folder with all the music tracks, voices and effect sounds in _wav_ format and _ogg_ format.
+
+[Audio in .WAV](https://github.com/lFreecss/Gunbird/tree/master/Audio%20WAV)
 
 **Music:**
 
