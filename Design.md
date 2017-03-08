@@ -29,7 +29,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="marion" width="100" height="100"/></td>
 <td>Yuan Nang</td>
-<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical chinese tale, [Journey to the West](https://en.wikipedia.org/wiki/Journey_to_the_West). She is voiced by Naoko Matsui.</td>
+<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical chinese tale, _Journey to the West_. She extens her staff as her charged shot ang uses swords as her sub-weapon. She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
