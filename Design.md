@@ -11,7 +11,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-ash.jpg" alt="marion" width="100" height="100"/></td>
 <td>Ash</td>
-<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies and his charged shot is a huge ball of energy. He is the fastest character in the game and he also hits the hardest but his bomb isn't instantaneous, unlike t¡the other characters.</td>
+<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies and his charged shot is a huge ball of energy. He is the fastest character in the game and he also hits the hardest but his bomb isn't instantaneous, unlike the other characters.</td>
 </tr>
 
 <tr>
