@@ -1,19 +1,69 @@
-Music:
+**Music:**
 
-* gunbird-032: ?
-* gunbird-033: Character Selection
-* gunbird-034: End of level
-* gunbird-035: Score screen
-* gunbird-040: Opening of the game / Level Castle
-* gunbird-041: Level Forest
-* gunbird-042: Level Train
-* gunbird-048:
-* gunbird-049:
-* gunbird-050:
-* gunbird-056:
-* gunbird-057:
-* gunbird-058:
-* gunbird-059:
-* gunbird-060:
-* gunbird-061:
-* gunbird-062:
+* gunbird-001 [Discover the Dream]: This track sounds on the _Character Selection_ screen.
+* gunbird-002 [Backstar's Fortress]: This track sounds at the _opening of the game_ (inserting coins screen) and at the level of the _Castle_.
+* gunbird-003 [Pointed Square]: This track sound at the level of the _Jungle_.
+* gunbird-004 [Trick Trump Train]: This track sound at the level of the _Town_.
+* gunbird-005 [Shot in the Underground]: This track sound at the level of the _Mine_.
+* gunbird-006 [Unknown Objects]: This track sound at the level of the _Ruin_.
+* gunbird-007 [Mistery Circle]: This track sound at the level of the _Shrine_.
+* gunbird-008 [Aqua Blue]: This track sound at the level of the _Ocean_.
+* gunbird-009 [The Trap - From the Ancient]: This track sound in the _Final_ level.
+* gunbird-010 [Chase The Case]: This track sounds to fight versus the _Boss_ at the levels: Castle, Jungle, Town, Mine, Ocean and Ruin.
+* gunbird-011 [High Energy]: This track sounds to fight versus the _Boss_ at the level of the Shrine.
+* gunbird-012 [Reborn]: This track sounds to fight versus the _Boss Majin_ at the Last Level.
+* gunbird-013 [We Did It]: This track sounds when you complete the stage (_Stage Clear_).
+* gunbird-014 [Dreamin' Again]: This track sounds in the _Score Screen_ when you have to regist your name.
+* gunbird-015 [The Ending of Gunbird A]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
+* gunbird-016 [The Ending of Gunbird B]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
+* gunbird-017 [The Ending of Gunbird C]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
+* gunbird-018 [The Ending of Gunbird D]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
+
+**Voices**
+
+When you choose this character on the Character Selection or during the game you die and start over:
+* gunbird-019 [Marion]: _Marion hasshin!_ (Also it sounds when you start the game)
+* gunbird-020 [Yung Yang]: _Omatuse arune!_
+* gunbird-021 [Valnus]: _Valnus hasshin!_
+* gunbird-022 [Tetsu]: _Jijii kenzan!_
+* gunbird-023 [Ash]: _Let’s Go!_
+
+When the character catches a Power Up on the level:
+* gunbird-024 [Marion]: _Power Up!_ 
+* gunbird-025 [Yung Yang]: _Power Up!_
+* gunbird-026 [Valnus]: _Power Up nari!_
+* gunbird-027 [Tetsu]: _Power Up dei!_
+* gunbird-028 [Ash]: _Power Up da!_
+
+When the character reaches the limit of his Power Up (level 4):
+* gunbird-029 [Marion]: _Oomouke!_ 
+* gunbird-030 [Yung Yang]: _Manzoku aru!_
+* gunbird-031 [Valnus]: _Hahhahhaha!_
+* gunbird-032 [Tetsu]: _Jijii kangeki!_
+* gunbird-033 [Ash]: _Iizo!_
+
+When the character uses his special attack (Bomb):
+* gunbird-034 [Marion]: _Wind shaver!_ 
+* gunbird-035 [Yung Yang]: _Bunshiin!_
+* gunbird-036 [Valnus]: _Valnus baster!_
+* gunbird-037 [Tetsu]: _Kuraiyagare!_
+* gunbird-038 [Ash]: _Bomber!_
+
+When the character dies during the game:
+* gunbird-039 [Marion]: _Waa!_ 
+* gunbird-040 [Yung Yang]: _Aaa!_
+* gunbird-041 [Valnus]: _Waa!_
+* gunbird-042 [Tetsu]: _Waa!_
+* gunbird-043 [Ash]: _Aaa!_
+
+These voice tracks have been found within the game file but have not been detected during the gameplay:
+* gunbird-044 [Marion]: _Ittekooi!_ 
+* gunbird-045 [Yung Yang]: _Yaa!_
+* gunbird-046 [Valnus]: _Roketto paanchi!_
+* gunbird-047 [Tetsu]: _Midareuchi dei!_
+* gunbird-048 [Ash]: _Hassha!_
+
+Finally, this track voice is heard every time a coin is inserted:
+* gunbird-049: _Ganbado!_ 
+
+**Effects**
