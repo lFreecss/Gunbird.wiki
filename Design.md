@@ -111,11 +111,11 @@ If the player chooses to keep on fighting, the genie dies and Yuan Nang is force
 ### Ending 9
 If the player chooses "Wish for love", Tetsu's dead pupil and boyfriend revives.
 
-![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-3.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-7.png)
 ### Ending 10
-If the player chooses "Wish for something special", Tetsu wishes to have a young body and he becomes even more muscular.
+If the player chooses "Wish for something special", Tetsu wishes to have a young body and he becomes even more muscular then before.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-4.png)
