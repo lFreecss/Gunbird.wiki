@@ -130,15 +130,15 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash11.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
 
-## Ending 12
-## Ending 13
-## Ending 14
-## Ending 15
-## Ending 16
-## Ending 17
-## Ending 18
-## Ending 19
-## Ending 20
+### Ending 12
+### Ending 13
+### Ending 14
+### Ending 15
+### Ending 16
+### Ending 17
+### Ending 18
+### Ending 19
+### Ending 20
 # **Analysis of each level**
 
 
@@ -147,3 +147,4 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 
 (John) Fonts:
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
+http://www.vgmuseum.com/end/arcade/b/gbt.htm
