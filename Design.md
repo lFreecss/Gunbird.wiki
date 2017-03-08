@@ -9,15 +9,15 @@ The game's plotline is diferent with every character of the game and there are t
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-ash.jpg" alt="marion" width="200" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-ash.jpg" alt="marion" width="100" height="100"/></td>
 <td>Ash</td>
-<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies and his charged shot is a huge ball of energy. He is the fastest character in the game and he also hits the hardest but his bomb isn't instantaneous, unlike the other characters.</td>
+<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies and his charged shot is a huge ball of energy. He is the fastest character in the game and he also hits the hardest but his bomb isn't instantaneous, unlike the other characters. He is voiced by Ryōtarō Okiayu.</td>
 </tr>
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="100" height="100"/></td>
 <td>Marion</td>
-<td>Info</td>
+<td>Marion is a 13 year old English Witch. She has a pet bunny whose sometimes abused by Marion. She uses a broom to fly and shoots homing stars as her charged shot. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka</td>
 </tr>
 
 <tr>
