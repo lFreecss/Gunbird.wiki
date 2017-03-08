@@ -131,6 +131,11 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
 
 ### Ending 12
+In the cooperative ending of Ash and Valnus, Ash wishes to become great adventurers of the universe.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus5.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus9.png)
 ### Ending 13
 ### Ending 14
 ### Ending 15
