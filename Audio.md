@@ -1,10 +1,10 @@
-In the following link you can find the folder with all the music tracks, voices and effect sounds in _wav_ format and _ogg_ format:
+In the following link you can find the folder with all the music tracks, voices and effect sounds in _wav_ format and _ogg_ format.
+
+To extract all the audio were used the program BridgeM1 that allows to extract the audio files of the roms of the emulator MAME.
 
 [Audio in .WAV](https://github.com/lFreecss/Gunbird/tree/master/Audio%20WAV)
 
-[Audio in .OGG](https://github.com/lFreecss/Gunbird/tree/master/Audio%20OGG)
-
-To extract all the audio were used the program BridgeM1 that allows to extract the audio files of the roms of the emulator MAME. 
+[Audio in .OGG](https://github.com/lFreecss/Gunbird/tree/master/Audio%20OGG) 
 
 **Music:**
 
