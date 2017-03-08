@@ -16,7 +16,7 @@ The game's plotline is diferent with every character of the game and there are t
 </tr>
 
 <tr>
-<td>![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)</td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="100" height="100"/></td>
 <td>Marion</td>
 <td>Info</td>
 </tr>
