@@ -1,3 +1,4 @@
+![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)
 # **Narrative Structure**
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there is also alternative plotlines with every combination of two characters.
 
@@ -15,7 +16,7 @@ The game's plotline is diferent with every character of the game and there are t
 </tr>
 
 <tr>
-<td>![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)</td>
+<td>![](http://www.hardcoregaming101.net/gunbird/character-marion.jpg)</td>
 <td>Marion</td>
 <td>Info</td>
 </tr>
