@@ -45,7 +45,26 @@ The game's plotline is diferent with every character of the game and there are t
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
-## Ending 1
+# Ending 1
+# Ending 2
+# Ending 3
+# Ending 4
+# Ending 5
+# Ending 6
+# Ending 7
+# Ending 8
+# Ending 9
+# Ending 10
+# Ending 11
+# Ending 12
+# Ending 13
+# Ending 14
+# Ending 15
+# Ending 16
+# Ending 17
+# Ending 18
+# Ending 19
+# Ending 20
 # **Analysis of each level**
 
 
