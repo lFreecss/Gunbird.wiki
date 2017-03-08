@@ -42,6 +42,9 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 # **Narrative Structure**
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there is also alternative plotlines with every combination of two characters.
 
+
+![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
+![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
 # **Analysis of each level**
 
 
