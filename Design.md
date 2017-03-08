@@ -53,12 +53,12 @@ If the player choses "Make me smarter", Atler, the genie, gives Ash the ability 
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-5.png)
-![](http://http://www.vgmuseum.com/end/arcade/b/gbash1-8.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash1-8.png)
 ### Ending 2
 If the player choses "Meet a beautiful woman", the genie transforms himself into a woman to mate with Ash.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-1.png)
-![](http://http://www.vgmuseum.com/end/arcade/b/gbash2-6.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash2-6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-7.png)
 
 ##Marion's endings
