@@ -86,7 +86,20 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-066: When Tetsu uses the bombs of the Special Attack and touch the ground.
 * gunbird-067: When Ash uses the bombs of the Special Attack and touch the ground.
 * gunbird-068: When an enemy receives a shot of the character.
-* gunbird-069: Explosion 
-* gunbird-069: Explosion 
-* gunbird-069: Explosion 
-* gunbird-069: Explosion 
+* gunbird-069: Explosion 01
+* gunbird-069: Explosion 02
+* gunbird-069: Explosion 03
+* gunbird-069: Explosion 04
+* gunbird-069: Explosion 05
+* gunbird-069: Explosion 06
+* gunbird-069: Explosion 07
+* gunbird-069: Explosion 08
+* gunbird-069: Explosion 09
+* gunbird-069: Explosion 10
+* gunbird-069: Explosion 11
+* gunbird-069: Explosion 12
+* gunbird-069: Explosion 13
+* gunbird-069: Explosion 14
+* gunbird-069: Explosion 15
+* gunbird-069: Explosion 16
+* gunbird-069: Explosion 17
