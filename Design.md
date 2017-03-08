@@ -49,13 +49,13 @@ The plotline consists about the main characters obtaining the magic mirror with 
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
 ### Ending 1
-If the player choses "Make me smarter", Atler, the genie, gives Ash the ability to control his hair at will.
+If the player chooses "Make me smarter", Atler, the genie, gives Ash the ability to control his hair at will.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-8.png)
 ### Ending 2
-If the player choses "Meet a beautiful woman", the genie transforms himself into a woman to mate with Ash.
+If the player chooses "Meet a beautiful woman", the genie transforms himself into a woman to mate with Ash.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-6.png)
@@ -64,12 +64,17 @@ If the player choses "Meet a beautiful woman", the genie transforms himself into
 ##Marion's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-choice.png)
 ### Ending 3
-If the player choses "Make a wish", the genie grants Marion the wish to become the greatest magician ever.
+If the player chooses "Make a wish", the genie grants Marion the wish to become the greatest magician ever.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-9.png)
 ### Ending 4
+If the player chooses "Let Bunny make a wish", the bunny becomes the king of the universe.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-4.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-9.png)
 ## Ending 5
 ## Ending 6
 ## Ending 7
