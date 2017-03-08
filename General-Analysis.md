@@ -15,4 +15,8 @@ A finales de los 60, bill pits, galaxy wars (recreativa)
 # **Technical Profile**
 # **History of the game**
 ![](http://www.mobygames.com/images/i/17/42/924892.png)
+
 _Psikyo logo_
+
+[Breve resumen de la mecanica del juego y como cionsigues chetarte]
+This game had a sequel, Gunbird 2 in 1998 and it was included in Gunbird Special Edition.
