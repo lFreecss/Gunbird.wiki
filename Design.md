@@ -35,7 +35,7 @@ The game's plotline is diferent with every character of the game and there are t
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="marion" width="100" height="100"/></td>
 <td>Tetsu</td>
-<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine, he shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
+<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
 </tr>
 </table>
 
