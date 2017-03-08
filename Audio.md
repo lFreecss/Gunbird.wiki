@@ -67,3 +67,13 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-049: _Ganbado!_ 
 
 **Effects**
+* gunbird-050: Change character on the Character Selection screen.
+* gunbird-051: When a character catches a Coin.
+* gunbird-052: When a character catches a Bomb. 
+* gunbird-053: Extra Life.
+* gunbird-053:
+* gunbird-053:
+* gunbird-053:
+* gunbird-053:
+* gunbird-053:
+* gunbird-053:
