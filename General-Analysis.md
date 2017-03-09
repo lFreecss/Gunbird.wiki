@@ -16,11 +16,13 @@ The game uses the 1st Generation Psikyo Hardware structured in:
 * **Sound**: Z80A + YM2610 or LZ8420M (Z80 core) + YMF286-K
 * **Custom Chips**: PS2001B, PS3103, PS3204, PS3305
 [IMAGEN CHIP]
+
 Monitor:
 * **Orientation**: Vertical
 * **Type**: Raster: Standard Resolution
 [IMAGEN RESOLUTION]
 * **CRT**: Color
+
 Controls:
 * **Number of simultaneous Players**: 2
 * **Maximum number of player**: 2
@@ -29,6 +31,7 @@ Controls:
 * **Joystick**: 8-way
 * **Buttons**: 2 [FireBomb]
 [IMAGEN BOTONES]
+
 Cabinet style:
 Upright/Standard
 [IMAGEN CABINET]
