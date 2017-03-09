@@ -29,7 +29,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 **Voices**
 
-When you choose this character on the Character Selection or during the game you die and start over:
+When you choose this character on the Character Selection or if you die in the game and start over:
 * gunbird-019 [Marion]: _Marion hasshin!_ (Also it sounds when you start the game)
 * gunbird-020 [Yung Nang]: _Omatuse arune!_
 * gunbird-021 [Valnus]: _Valnus hasshin!_
