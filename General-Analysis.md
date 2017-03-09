@@ -60,9 +60,10 @@ _Recreative machine_
 
 _Sega Saturn video game cover_
 
-* **Play Station**: 1. Japan, XS Games, December 1995 
-                    2. Europe, XS Games, 2002
-                    3. North america, XS Games, March 2003
+* **Play Station**: 
+1. Japan, XS Games, December 1995 
+2. Europe, XS Games, 200
+3. North america, XS Games, March 2003
 
 * **Yahoo Mobile**: Cave, 2002
 
