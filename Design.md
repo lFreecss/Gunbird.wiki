@@ -53,7 +53,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <td>The Trump</td>
 <td>The Trump are a group of three pirates, consisting of Ace, the short guy, Claude, the big guy, and a woman known as the boss. They try to stop the player with robot bosses.</td>
 </tr>
-
+</table>
 
 # **Narrative Structure**
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
