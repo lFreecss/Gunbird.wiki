@@ -20,5 +20,5 @@ _Psikyo logo_
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 _Sega Saturn video game cover and recreative machine_
 
-[Breve resumen de la mecanica del juego y como cionsigues chetarte]
+Gunbird is an aircraft vertical scrolling game that consists of destroying as many enemies as possible while travelling around the world collecting the four pieces of the magic mirror that will grant you any wish. When you destroy enemies, they can possibly leave on the map bullets for improvement your usual shoot: **Power up** or collect more bombs to use it at any time.
 This game had a sequel, Gunbird 2 in 1998 and it was included in Gunbird Special Edition.
