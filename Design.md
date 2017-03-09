@@ -182,6 +182,13 @@ In the cooperative ending of Valnus and Yuan Nang, Yuan Nang wishes to be the st
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang8.png)
 
 ### Ending 19
+In the cooperative ending of Valnus and Tetsu, Tetsu wishes for Valnus to become a human being, but runs off when he gets disapointed of Valnus' phisical aparience.
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu5.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu9.png)
+
 ### Ending 20
 # **Analysis of each level**
 
