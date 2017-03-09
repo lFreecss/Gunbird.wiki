@@ -10,16 +10,16 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 * gunbird-001 [Discover the Dream]: This track sounds on the _Character Selection_ screen.
 * gunbird-002 [Backstar's Fortress]: This track sounds at the _opening of the game_ (inserting coins screen) and at the level of the _Castle_.
-* gunbird-003 [Pointed Square]: This track sound at the level of the _Jungle_.
-* gunbird-004 [Trick Trump Train]: This track sound at the level of the _Town_.
-* gunbird-005 [Shot in the Underground]: This track sound at the level of the _Mine_.
-* gunbird-006 [Unknown Objects]: This track sound at the level of the _Ruin_.
-* gunbird-007 [Mistery Circle]: This track sound at the level of the _Shrine_.
-* gunbird-008 [Aqua Blue]: This track sound at the level of the _Ocean_.
+* gunbird-003 [Pointed Square]: This track sounds at the _Jungle_ level.
+* gunbird-004 [Trick Trump Train]: This track sound at the _Town_ level.
+* gunbird-005 [Shot in the Underground]: This track sound at the _Mine level_.
+* gunbird-006 [Unknown Objects]: This track sound at _Ruins_ level.
+* gunbird-007 [Mistery Circle]: This track sound at the _Shrine_ level.
+* gunbird-008 [Aqua Blue]: This track sound at the _Ocean_ level.
 * gunbird-009 [The Trap - From the Ancient]: This track sound in the _Final_ level.
-* gunbird-010 [Chase The Case]: This track sounds to fight versus the _Boss_ at the levels: Castle, Jungle, Town, Mine, Ocean and Ruin.
-* gunbird-011 [High Energy]: This track sounds to fight versus the _Boss_ at the level of the Shrine.
-* gunbird-012 [Reborn]: This track sounds to fight versus the _Boss Majin_ at the Last Level.
+* gunbird-010 [Chase The Case]: This track sounds at the fight versus the _Boss_ from the levels: Castle, Jungle, Town, Mine, Ocean and Ruin.
+* gunbird-011 [High Energy]: This track sounds at the fight versus the _Boss_ from the level of the Shrine.
+* gunbird-012 [Reborn]: This track sounds at the fight versus the _Boss Majin_ at the Last Level.
 * gunbird-013 [We Did It]: This track sounds when you complete the stage (_Stage Clear_).
 * gunbird-014 [Dreamin' Again]: This track sounds in the _Score Screen_ when you have to regist your name.
 * gunbird-015 [The Ending of Gunbird A]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
