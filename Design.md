@@ -22,13 +22,13 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="200" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="600" height="100"/></td>
 <td>Valnus</td>
 <td>Valnus is a robot that works for Communist Russia and was made six months before the acts of gunbird take place. He can shoot lasers and missiles and has a short range punch for his charged shot and his bomb is a gigantic laser. Valnus has some of the best firepower in the game. He is voiced by Kazuya Tatekabe.</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="yuannang" width="200" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="yuannang" width="600" height="100"/></td>
 <td>Yuan Nang</td>
 <td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot ang uses swords as her sub-weapon. Her bomb are a lot of shadow replicas of herself that fill up all the screen. Because of her raw power, she is a very good character for new players. She is voiced by Naoko Matsui.</td>
 </tr>
@@ -50,13 +50,13 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/characters-pirates1.png" alt="thetrump" width="600" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/characters-pirates1.png" alt="thetrump" width="300" height="100"/></td>
 <td>The Trump</td>
 <td>The Trump are a group of three pirates, consisting of Ace, the short guy, Claude, the big guy, and a woman known as the boss. They try to stop the player with robot bosses.</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-atler.jpg" alt="atler" width="600" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-atler.jpg" alt="atler" width="300" height="100"/></td>
 <td>Atler</td>
 <td>Alter is the genie of the magic mirror. He is also the final boss of the game. He takes the wishes of the main characters quite literally, which leads to funny results.</td>
 </tr>
