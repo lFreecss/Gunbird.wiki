@@ -16,25 +16,25 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="100" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="600" height="100"/></td>
 <td>Marion</td>
 <td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by Marion, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. Her bomb are several crescents that are shot in every direction. She is voiced by Chiharu Tanaka.</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="marion" width="100" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="600" height="100"/></td>
 <td>Valnus</td>
 <td>Valnus is a robot that works for Communist Russia and was made six months before the acts of gunbird take place. He can shoot lasers and missiles and has a short range punch for his charged shot and his bomb is a gigantic laser. Valnus has some of the best firepower in the game. He is voiced by Kazuya Tatekabe.</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="marion" width="100" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="yuannang" width="600" height="100"/></td>
 <td>Yuan Nang</td>
 <td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character Sun Wukong from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot ang uses swords as her sub-weapon. Her bomb are a lot of shadow replicas of herself that fill up all the screen. Because of her raw power, she is a very good character for new players. She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="marion" width="100" height="100"/></td>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="tetsu" width="600" height="100"/></td>
 <td>Tetsu</td>
 <td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
 </tr>
