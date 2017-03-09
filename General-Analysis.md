@@ -54,7 +54,7 @@ Versions:
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 _Recreative machine_
 
-![](http://www.gamesdatabase.org/media/arcade/artwork-cabinet/gunbird)
+![](http://imgur.com/a/vM7Wz)
 
 * **Sega Saturn**: Japan, Atlus, December 1995
 
@@ -67,7 +67,7 @@ _Sega Saturn cover_
  - Europe, XS Games, 200
  - North america, XS Games, March 2003
 
-![](http://imgur.com/a/vM7Wz)
+![](http://img1.game-oldies.com/sites/default/files/packshots/sony-playstation/mobile-light-force-usa.jpg)
 _PlayStation cover_
 
 * **Yahoo Mobile**: Cave, 2002
