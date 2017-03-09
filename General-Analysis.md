@@ -61,9 +61,9 @@ _Recreative machine_
 _Sega Saturn cover_
 
 * **Play Station** (Mobile Light Force): 
-1. Japan, XS Games, December 1995 
-2. Europe, XS Games, 200
-3. North america, XS Games, March 2003
+ - Japan, XS Games, December 1995 
+ - Europe, XS Games, 200
+ - North america, XS Games, March 2003
 
 ![](http://img1.game-oldies.com/sites/default/files/packshots/sony-playstation/mobile-light-force-usa.jpg)
 
