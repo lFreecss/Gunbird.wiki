@@ -66,6 +66,7 @@ _Sega Saturn cover_
  - North america, XS Games, March 2003
 
 ![](http://img1.game-oldies.com/sites/default/files/packshots/sony-playstation/mobile-light-force-usa.jpg)
+
 _PlayStation cover_
 
 * **Yahoo Mobile**: Cave, 2002
