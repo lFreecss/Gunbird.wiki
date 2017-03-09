@@ -145,6 +145,11 @@ In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang9.png)
 ### Ending 14
+In the cooperative ending of Ash and Tetsu, their wishes of having a handsome boyfriend and a space rocket get mixed.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu3.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu5.png)
 ### Ending 15
 ### Ending 16
 ### Ending 17
