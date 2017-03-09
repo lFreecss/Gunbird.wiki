@@ -234,12 +234,12 @@ Shrine level (final level)
 Items:
 <table>
 <tr>
-<td>Power up</td>
-<td></td>
+<td>Item</td>
+<td>Name</td>
 <td>Information</td>
 <td>Bonus</td>
 </tr>
-
+</table>
 
 
 # **Gameplay**
