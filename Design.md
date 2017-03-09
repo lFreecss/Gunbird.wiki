@@ -176,6 +176,11 @@ In the cooperative ending of Marion and Tetsu, they start arguing about the wish
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu10.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu11.png)
 ### Ending 18
+In the cooperative ending of Valnus and Yuan Nang, Yuan Nang wishes to be the strongest person in the world and becomes a Super Saiyan, which is a reference to _Dragon Ball Z_.
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang6.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang8.png)
+
 ### Ending 19
 ### Ending 20
 # **Analysis of each level**
