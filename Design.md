@@ -241,9 +241,10 @@ Items:
 </tr>
 
 <tr>
-<td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_PowerUp.jpg" alt="marion" width="100" height="100"/></td>
+<td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_PowerUp.jpg" alt="powerup" width="100" height="100"/></td>
 <td>Power up</td>
-<td>It gives you a power up.</td>
+<td>When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars).</td>
+<td>2000 points*</td>
 </tr>
 </table>
 
