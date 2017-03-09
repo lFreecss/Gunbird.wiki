@@ -57,6 +57,7 @@ _Recreative machine_
 * **Sega Saturn**: Japan, Atlus, December 1995
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Gunbird.png/250px-Gunbird.png)
+
 _Sega Saturn video game cover_
 
 * **Play Station**: 1. Japan, XS Games, December 1995 
