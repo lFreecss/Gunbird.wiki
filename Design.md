@@ -151,6 +151,13 @@ In the cooperative ending of Ash and Tetsu, their wishes of having a handsome bo
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu5.png)
 ### Ending 15
+In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she ends up conquering the world and becoming the queen.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus2.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus4.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus5.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus6.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus8.png)
 ### Ending 16
 ### Ending 17
 ### Ending 18
