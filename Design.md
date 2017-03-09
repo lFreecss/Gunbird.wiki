@@ -239,6 +239,12 @@ Items:
 <td>Information</td>
 <td>Bonus</td>
 </tr>
+
+<tr>
+<td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_PowerUp.jpg" alt="marion" width="100" height="100"/></td>
+<td>Power up</td>
+<td>It gives you a power up.</td>
+</tr>
 </table>
 
 
