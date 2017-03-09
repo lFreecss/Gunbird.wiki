@@ -250,14 +250,14 @@ Items:
 <tr>
 <td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_Bomb.jpg" alt="bomb" width="300" height="100"/></td>
 <td>Bomb</td>
-<td></td>
+<td>When this power up is grabs, the player obtains one extra bomb. The player starts with two bombs after each life. The bombs are the most powerful attack in the game, but are limited.</td>
 <td>10000 points*</td>
 </tr>
 
 <tr>
 <td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_Coin.jpg" alt="coin" width="300" height="100"/></td>
 <td>Coin</td>
-<td></td>
+<td>The purpose of grabbing the coin is just to obtain points.</td>
 <td>200 points</td>
 </tr>
 </table>
