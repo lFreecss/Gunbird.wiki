@@ -223,7 +223,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 # **Analysis of each level**
 Jungle level
 Town level
-Sea level
+Mine level
+Ocean level
 
 
 # **Gameplay**
