@@ -47,8 +47,23 @@ Gunbird was developed and published by Psikyo in 1994. His artist was Hirofumi N
 The game is an aircraft vertical scrolling game that consists of destroying as many enemies as possible while travelling around the world collecting the four pieces of the magic mirror that will grant you any wish. When you destroy enemies, they can possibly leave on the map bullets for improvement your usual shoot: **Power up** or collect more bombs to use it at any time.
 This game had a sequel, Gunbird 2 in 1998 and it was included in Gunbird Special Edition.
 
-Gunbird has been re
-![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Gunbird.png/250px-Gunbird.png)
+Gunbird has been re-released multiple times.
+Versions:
+
+* **Arcade**: Japan, Psikyo, 1994
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
-_Sega Saturn video game cover and recreative machine_
+_Recreative machine_
+
+* **Sega Saturn**: Japan, Atlus, December 1995
+![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Gunbird.png/250px-Gunbird.png)
+_Sega Saturn video game cover_
+
+* **Play Station**: 1. Japan, XS Games, December 1995 
+                    2. Europe, XS Games, 2002
+                    3. North america, XS Games, March 2003
+
+* **Yahoo Mobile**: Cave, 2002
+
+* **PC**: Steam, July 2015
+
 
