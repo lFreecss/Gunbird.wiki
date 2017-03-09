@@ -246,8 +246,22 @@ Items:
 <td>When the player grabs the power up, the normal shot of the character gets an upgrade that allows them to shoot more lasers or shoot special lasers (for example, Marion shoots homing stars).</td>
 <td>2000 points*</td>
 </tr>
-</table>
 
+<tr>
+<td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_Bomb.jpg" alt="bomb" width="300" height="100"/></td>
+<td>Bomb</td>
+<td></td>
+<td>10000 points*</td>
+</tr>
+
+<tr>
+<td><img src="http://www.world-of-arcades.net/1945/Gunbird/Symbol_Bomb.jpg" alt="coin" width="300" height="100"/></td>
+<td>Coin</td>
+<td></td>
+<td>200 points</td>
+</tr>
+</table>
+*When the player obtains this power up, the player only gets the bonification if they are maxed out of that same item.
 
 # **Gameplay**
 
