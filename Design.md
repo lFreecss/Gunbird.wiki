@@ -167,6 +167,14 @@ In the cooperative ending of Marion and Yuan Nang, they start arguing about the 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang6.png)
 ### Ending 17
+In the cooperative ending of Marion and Tetsu, they start arguing about the wish and The Trump sneak up behind them to wish the strongest robot in the world, which helps them conquer the world in three hours.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu2.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu5.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu7.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu10.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu11.png)
 ### Ending 18
 ### Ending 19
 ### Ending 20
