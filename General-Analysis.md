@@ -54,6 +54,8 @@ Versions:
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 _Recreative machine_
 
+![](http://www.gamesdatabase.org/media/arcade/artwork-cabinet/gunbird)
+
 * **Sega Saturn**: Japan, Atlus, December 1995
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Gunbird.png/250px-Gunbird.png)
