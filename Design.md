@@ -1,4 +1,5 @@
-# **Characters**
+# **Narrative Structure**
+## **Characters**
 Gunbird has five diferent playable characters with their own abilities, motivations and personality.
 
 <table>
@@ -61,7 +62,6 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 </table>
 
-# **Narrative Structure**
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
 
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
