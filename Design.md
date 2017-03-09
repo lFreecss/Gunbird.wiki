@@ -1,4 +1,4 @@
-# **Playable Characters**
+# **Characters**
 Gunbird has five diferent playable characters with their own abilities, motivations and personality.
 
 <table>
@@ -38,6 +38,22 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
 </tr>
 </table>
+
+##Non playable characters
+
+<table>
+<tr>
+<td>Character</td>
+<td>Name</td>
+<td>Information</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/characters-pirates1.png" alt="marion" width="100" height="100"/></td>
+<td>The Trump</td>
+<td>The Trump are a group of three pirates, consisting of Ace, the short guy, Claude, the big guy, and a woman known as the boss. They try to stop the player with robot bosses.</td>
+</tr>
+
 
 # **Narrative Structure**
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
