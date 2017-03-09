@@ -39,7 +39,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 </table>
 
-##Non playable characters
+## Non playable characters
 
 <table>
 <tr>
@@ -52,6 +52,12 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <td><img src="http://www.hardcoregaming101.net/gunbird/characters-pirates1.png" alt="marion" width="100" height="100"/></td>
 <td>The Trump</td>
 <td>The Trump are a group of three pirates, consisting of Ace, the short guy, Claude, the big guy, and a woman known as the boss. They try to stop the player with robot bosses.</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-atler.jpg" alt="marion" width="100" height="100"/></td>
+<td>Alter</td>
+<td>Alter is the genie of the magic mirror. He is also the final boss of the game. He takes the wishes of the main characters quite literally, which leads to funny results.</td>
 </tr>
 </table>
 
