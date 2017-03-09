@@ -58,12 +58,16 @@ _Recreative machine_
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Gunbird.png/250px-Gunbird.png)
 
-_Sega Saturn video game cover_
+_Sega Saturn cover_
 
-* **Play Station**: 
+* **Play Station** (Mobile Light Force): 
 1. Japan, XS Games, December 1995 
 2. Europe, XS Games, 200
 3. North america, XS Games, March 2003
+
+![](http://img1.game-oldies.com/sites/default/files/packshots/sony-playstation/mobile-light-force-usa.jpg)
+
+_PlayStation cover
 
 * **Yahoo Mobile**: Cave, 2002
 
