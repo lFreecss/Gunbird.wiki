@@ -206,4 +206,4 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 (John) Fonts:
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
-http://www.vgmuseum.com/end/arcade/b/gbt.htm
+http://www.vgmuseu.com/end/arcade/b/gbt.htm
