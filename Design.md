@@ -231,6 +231,15 @@ Temple level 1
 Temple level 2
 Shrine level (final level)
 
+Items:
+<table>
+<tr>
+<td>Power up</td>
+<td></td>
+<td>Information</td>
+<td>Bonus</td>
+</tr>
+
 
 
 # **Gameplay**
