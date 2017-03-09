@@ -225,6 +225,12 @@ Jungle level
 Town level
 Mine level
 Ocean level
+Train level
+
+Temple level 1
+Temple level 2
+Shrine level (final level)
+
 
 
 # **Gameplay**
