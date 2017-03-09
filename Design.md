@@ -159,6 +159,13 @@ In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she end
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus8.png)
 ### Ending 16
+In the cooperative ending of Marion and Yuan Nang, they start arguing about the wish so the bunny wishes for them to stop fighting.
+
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang1.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang2.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang3.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang4.png)
+![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang6.png)
 ### Ending 17
 ### Ending 18
 ### Ending 19
