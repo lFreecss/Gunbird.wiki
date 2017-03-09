@@ -67,7 +67,7 @@ _Sega Saturn cover_
 
 ![](http://img1.game-oldies.com/sites/default/files/packshots/sony-playstation/mobile-light-force-usa.jpg)
 
-_PlayStation cover
+_PlayStation cover_
 
 * **Yahoo Mobile**: Cave, 2002
 
