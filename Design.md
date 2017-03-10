@@ -221,15 +221,15 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 # **Analysis of each level**
-Jungle level
-Town level
-Mine level
-Ocean level
-Train level
+##Jungle level
+##Town level
+##Mine level
+##Ocean level
+##Train level
 
-Temple level 1
-Temple level 2
-Shrine level (final level)
+##Temple level 1
+##Temple level 2
+##Shrine level (final level)
 
 Items:
 <table>
