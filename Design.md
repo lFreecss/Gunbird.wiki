@@ -264,7 +264,7 @@ Items:
 *When the player obtains this power up, the player only gets the bonification if they are maxed out of that same item.
 
 # **Gameplay**
-
+The 
 
 (John) Fonts:
 wikipedia
