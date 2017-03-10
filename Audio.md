@@ -64,7 +64,7 @@ When the character dies during the game:
 * gunbird-042 [Tetsu]: _Waa!_
 * gunbird-043 [Ash]: _Aaa!_
 
-These voice tracks have been found within the game file but have not been detected during the gameplay:
+When the player keeps pressing the shoot button and makes an attack loaded.:
 * gunbird-044 [Marion]: _Ittekooi!_ 
 * gunbird-045 [Yung Nang]: _Yaa!_
 * gunbird-046 [Valnus]: _Roketto paanchi!_
@@ -126,7 +126,7 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-098: Electricity in robots
 * gunbird-099: Roar of the Dragon
 * gunbird-100: Roar of Majin
-* gunbird-101: Unknown
+* gunbird-101: Charged Shot
 * gunbird-102: Unknown
 * gunbird-103: Unknown
 * gunbird-104: Unknown
