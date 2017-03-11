@@ -448,7 +448,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_07_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
 <td>200</td>
 <td>1</td>
