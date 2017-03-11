@@ -26,5 +26,6 @@ At the left bottom there are the special ammo that the character can use to figh
 # Game Over & Scores
 
 When the player has wasted all lifes in the game, he will be able to see in the screen "Game Over" and "Continue" next to a countdown. He will have nine seconds to introduce a coin before the game ends and the principal screen appear.
+
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/018.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/scores.png)
