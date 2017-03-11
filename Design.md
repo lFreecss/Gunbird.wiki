@@ -65,8 +65,8 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
 
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
-![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
-![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
+![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Wiki%20Files/Narrative%20Structure/Narrative-Structure-1.gif)
+![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Wiki%20Files/Narrative%20Structure/Narrative%20Structure%202.PNG)
 
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
