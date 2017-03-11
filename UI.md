@@ -1,1 +1,1 @@
-You cand find the UI imatges: [UI](https://github.com/lFreecss/Gunbird/tree/master/Gunbird_UI) in our repository.
+You cand find the [UI imatges](https://github.com/lFreecss/Gunbird/tree/master/Gunbird_UI) in our repository.
