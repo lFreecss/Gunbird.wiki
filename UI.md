@@ -10,14 +10,14 @@ While you do not enter a coin, a video will appear showing the company logo "Psi
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/003.png)
 
 
-# Start & Character menu
+# Start & Character Menu
 As soon as the player has entered the coin an screen with the start button will appear, and when you press it the screen will change to the select character menu. At this moment the player has a countdown starting with nine until zero to choose between any of the five characters.
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/Yuan.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/014.png) 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/015.png)
 
-# In game
+# In Game
 In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone the start button will be blinking at the top right corner. 
 At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered. 
 
