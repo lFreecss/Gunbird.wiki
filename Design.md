@@ -749,6 +749,128 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 ##Ocean level
 
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td>Balloon</td>
+<td>500</td>
+<td>20</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_02_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Tornado</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Rotating Turret</td>
+<td>500</td>
+<td>2</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_04_Rail_Tank.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Boat</td>
+<td>1.000</td>
+<td>60</td>
+<td>1 Bomb or 1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_05_Oil_Tank.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Turret Tower</td>
+<td>2.000</td>
+<td>50</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_06_Armored_Airship.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Dock Turret</td>
+<td>400</td>
+<td>15</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_07_Rail_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Dock Building</td>
+<td>800</td>
+<td>55</td>
+<td>5 Coins</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_08_Robot_Shoulders.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ace's Airship</td>
+<td>5.000</td>
+<td>92</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_09_Robot_Machineguns.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ship Turret</td>
+<td>800</td>
+<td>30</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_10_Flying_Core.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ship Cannon</td>
+<td>2.000</td>
+<td>28</td>
+<td>-</td>
+</tr>
+
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ship Shooting Pole</td>
+<td>5.000</td>
+<td>165</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ship Main Turret</td>
+<td>10.000</td>
+<td>275</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Pterodactile Robot</td>
+<td>10.000</td>
+<td>375</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Pterodactile Robot (Wing)</td>
+<td>4.000</td>
+<td>160</td>
+<td>1 Power-Up</td>
+</tr>
+
 ##Temple level 1
 ##Temple level 2
 ##Shrine level (final level)
