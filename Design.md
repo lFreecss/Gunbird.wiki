@@ -401,7 +401,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_01_Balloon.PNG" alt="balloon" width="75" height="100"/></td>
 <td>Balloon</td>
 <td>500</td>
 <td>20</td>
