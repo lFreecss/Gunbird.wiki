@@ -714,10 +714,18 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
-<td>BOSS: Robot Shoulders</td>
+<td>BOSS: Robot (Shoulders)</td>
 <td>3.000</td>
 <td>200</td>
 <td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Robot (Machineguns)</td>
+<td>2.000</td>
+<td>40</td>
+<td>-</td>
 </tr>
 
 <tr>
