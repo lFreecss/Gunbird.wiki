@@ -931,7 +931,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 *When the player obtains this power up, the player only gets the bonification if they are maxed out of that same item.
 
 # **Gameplay**
-Gunbird is an arcade top scroller shoot' them up, in which the objective is getting through the stage killing as much enemies inside as possible. There are five playable characters, with the same type of shots, but being different with every characer. There are three types of shots: the normal shot, the charged shot and the bomb; being the normal shot the fastest but the most weak of the three, the charged shot a slow but really strong shot, and the bomb really strong and with lot of reach, but with limited uses.
+Gunbird is an arcade vertically scrolling shoot' them up, in which the objective is getting through stage killing as much enemies inside as possible. There are five playable characters, with the same type of shots, but being different with every characer. There are three types of shots: the normal shot, the charged shot and the bomb; being the normal shot the fastest but the most weak of the three, the charged shot a slow but really strong shot, and the bomb really strong and with lot of reach, but with limited uses.
 When the player obtains a power up, their normal shot increases in number of shots and reach. The normal shot can be upgraded up to four times.
 
 ###Ash:
@@ -945,7 +945,8 @@ The controls for this game are simple. You got a stick in the arcade machine to 
 
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 (John) Fonts:
-wikipedia
+
+https://en.wikipedia.org/wiki/Gunbird
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
 http://www.vgmuseum.com/end/arcade/b/gb.htm
 http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm
