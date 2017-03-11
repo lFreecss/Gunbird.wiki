@@ -283,7 +283,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Machine Gun</td>
 <td>400</td>
 <td>15</td>
-<td>?</td>
+<td>-</td>
 <td> </td>
 </tr>
 
@@ -347,7 +347,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>1.000</td>
 <td>25</td>
 <td>-</td>
-<td>BOSS</td>
+<td> </td>
 </tr>
 
 <tr>
@@ -356,7 +356,34 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 <td>90</td>
 <td>-</td>
-<td>BOSS</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>BOSS: Fortress (Engine)</td>
+<td>2.000</td>
+<td>24</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>BOSS: Fortress (Turrets)</td>
+<td>1.000</td>
+<td>80</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>BOSS: Flying Fortress (Phase 2)</td>
+<td>15.000</td>
+<td>245</td>
+<td>-</td>
+<td> </td>
 </tr>
 
 </table>
@@ -474,20 +501,20 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
-<td>Robot Kinght (Phase 1)</td>
+<td>BOSS: Robot Kinght (Phase 1)</td>
 <td>-</td>
 <td>400</td>
 <td>-</td>
-<td>BOSS</td>
+<td>  </td>
 </tr>
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
-<td>Robot Knight (Phase 2)</td>
+<td>BOSS: Robot Knight (Phase 2)</td>
 <td>25.000</td>
 <td>350</td>
 <td>2 Power-Up (The Shield)</td>
-<td>BOSS</td>
+<td> </td>
 </tr>
 
 </table>
