@@ -1,6 +1,6 @@
-1. Narrative Structure
-2. Analysis of each level
-3. Gameplay
+1. [Narrative Structure](https://github.com/lFreecss/Gunbird/wiki/Design#narrative-structure)
+2. [Analysis of each level](https://github.com/lFreecss/Gunbird/wiki/Design#analysis-of-each-level)
+3. [Gameplay](https://github.com/lFreecss/Gunbird/wiki/Design#gameplay)
 
 # **Narrative Structure**
 ## **Characters**
