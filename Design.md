@@ -948,6 +948,34 @@ When the player obtains a power up, their normal shot increases in number of sho
 <td>Cosas.</td>
 <td>Cosas.</td>
 </tr>
+
+<tr>
+<td>Marion</td>
+<td>Es</td>
+<td>Cosas.</td>
+<td>Cosas.</td>
+</tr>
+
+<tr>
+<td>Valnus</td>
+<td>Es</td>
+<td>Cosas.</td>
+<td>Cosas.</td>
+</tr>
+
+<tr>
+<td>Yuan Nang</td>
+<td>Es</td>
+<td>Cosas.</td>
+<td>Cosas.</td>
+</tr>
+
+<tr>
+<td>Tetsu</td>
+<td>Es</td>
+<td>Cosas.</td>
+<td>Cosas.</td>
+</tr>
 </table>
 (John) Fonts:
 wikipedia
