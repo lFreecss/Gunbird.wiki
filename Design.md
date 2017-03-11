@@ -326,8 +326,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
 <td>The Boss Robot</td>
-<td>12</td>
-<td>-</td>
+<td>6.000</td>
+<td>92</td>
 <td>1 Power-Up</td>
 <td> </td>
 </tr>
