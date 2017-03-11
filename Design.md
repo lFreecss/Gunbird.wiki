@@ -657,7 +657,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
 <td>20</td>
@@ -665,7 +665,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_02_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_02_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
 <td>200</td>
 <td>1</td>
@@ -673,7 +673,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_03_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
 <td>500</td>
 <td>2</td>
@@ -681,7 +681,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_04_Window_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_04_Rail_Tank.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rail Tank</td>
 <td>5.000</td>
 <td>50</td>
@@ -689,7 +689,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_05_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_05_Oil_Tank.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Oil Tank</td>
 <td>1.000</td>
 <td>20</td>
@@ -697,7 +697,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_06_Rooftop_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_06_Armored_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Airship</td>
 <td>5.000</td>
 <td>90</td>
@@ -705,7 +705,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_07_Chimney_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_07_Rail_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Rail Armored Robot</td>
 <td>8.000</td>
 <td>300</td>
@@ -713,7 +713,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_08_Robot_Shoulders.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot (Shoulders)</td>
 <td>3.000</td>
 <td>200</td>
@@ -721,7 +721,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_09_Robot_Machineguns.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot (Machineguns)</td>
 <td>2.000</td>
 <td>40</td>
@@ -729,7 +729,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_09_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_10_Flying_Core.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Core</td>
 <td>15.000</td>
 <td>470</td>
@@ -738,7 +738,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_10_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Bomb</td>
 <td>500</td>
 <td>4</td>
