@@ -22,3 +22,7 @@ In the HUD there are different things that we can talk about. At the top left co
 At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered. 
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/InGame.png)
+
+# Game Over
+
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/018.png)
