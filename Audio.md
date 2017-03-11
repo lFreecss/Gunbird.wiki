@@ -6,7 +6,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 
 [Audio in .OGG](https://github.com/lFreecss/Gunbird/tree/master/Audio%20OGG) 
 
-**Music:**
+## **Music**
 
 * gunbird-001 [Discover the Dream]: This track sounds on the _Character Selection_ screen.
 * gunbird-002 [Backstar's Fortress]: This track sounds at the _opening of the game_ (inserting coins screen) and at the level of the _Castle_.
@@ -27,7 +27,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 * gunbird-017 [The Ending of Gunbird C]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
 * gunbird-018 [The Ending of Gunbird D]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
 
-**Voices**
+## **Voices**
 
 When you choose this character on the Character Selection or if you die in the game and start over:
 * gunbird-019 [Marion]: _Marion hasshin!_ (Also it sounds when you start the game)
@@ -74,7 +74,7 @@ When the player keeps pressing the shoot button and makes an attack loaded.:
 Finally, this track voice is heard every time a coin is inserted:
 * gunbird-049: _Ganbado!_ 
 
-**Effects**
+## **Effects**
 * gunbird-050: Change character on the Character Selection screen
 * gunbird-051: When a character catches a Coin
 * gunbird-052: When a character catches a Bomb
