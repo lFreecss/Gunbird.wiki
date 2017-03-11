@@ -397,7 +397,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>SCORE</td>
 <td>HIT POINTS</td>
 <td>ITEM</td>
-<td>DESCRIPTION</td>
 </tr>
 
 <tr>
@@ -406,7 +405,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>500</td>
 <td>20</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -415,7 +413,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>4.000</td>
 <td>20</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -424,7 +421,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>500</td>
 <td>2</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -433,7 +429,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>4.000</td>
 <td>88</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -442,7 +437,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>3.000</td>
 <td>10</td>
 <td>1 Bomb</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -451,7 +445,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>200</td>
 <td>1</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -460,7 +453,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>200</td>
 <td>1</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -469,7 +461,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>1.000</td>
 <td>20</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -478,7 +469,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>3.000</td>
 <td>25</td>
 <td>2 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -487,7 +477,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 <td>12</td>
 <td>1 Coin</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -496,7 +485,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>6.000</td>
 <td>90</td>
 <td>3 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
@@ -505,7 +493,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 <td>400</td>
 <td>-</td>
-<td>  </td>
 </tr>
 
 <tr>
@@ -514,7 +501,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>25.000</td>
 <td>350</td>
 <td>2 Power-Up (The Shield)</td>
-<td> </td>
 </tr>
 
 </table>
