@@ -23,6 +23,7 @@ At the left bottom there are the special ammo that the character can use to figh
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/InGame.png)
 
-# Game Over
+# Game Over & Scores
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/018.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/scores.png)
