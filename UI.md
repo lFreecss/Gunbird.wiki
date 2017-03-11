@@ -18,6 +18,7 @@ As soon as the player has entered the coin an screen with the start button will 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/015.png)
 
 # In game
-In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone the start button will be blinking at the top right corner.  
+In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone the start button will be blinking at the top right corner. 
+At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered. 
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/InGame.png)
