@@ -246,7 +246,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
 <td>Castle Mortar</td>
-<td>4.000</td>
+<td>4000</td>
 <td>20</td>
 <td>-</td>
 <td> </td>
@@ -264,13 +264,92 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
 <td>Armored Robot</td>
-<td>4.000</td>
+<td>4000</td>
 <td>88</td>
 <td>1 Power Up</td>
 <td> </td>
 </tr>
 
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Castle Structure A</td>
+<td>3000</td>
+<td>10</td>
+<td>1 Bomb</td>
+<td> </td>
+</tr>
 
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Drone</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Torpedo</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Castle Turret</td>
+<td>1000</td>
+<td>20</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Castle Structure B</td>
+<td>3000</td>
+<td>25</td>
+<td>2 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Vase</td>
+<td>12</td>
+<td>-</td>
+<td>1 Coin</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Claude's Robot</td>
+<td>6000</td>
+<td>90</td>
+<td>3 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Robot Kinght (Phase 1)</td>
+<td>-</td>
+<td>400</td>
+<td>-</td>
+<td>BOSS</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Robot Knight (Phase 2)</td>
+<td>25000</td>
+<td>350</td>
+<td>2 Power-Up (The Shield)</td>
+<td>BOSS</td>
+</tr>
 
 </table>
 
