@@ -4,4 +4,4 @@ As long as you do not enter a currency, a video will appear showing the company 
 
 
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/master/Gunbird_UI/000.png)                ![]
-(https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/001.png)
+                              (https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/001.png)
