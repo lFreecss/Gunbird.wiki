@@ -7,5 +7,5 @@ While you do not enter a coin, a video will appear showing the company logo "Psi
                               (https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/001.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/007.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/005.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/002.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/008.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/003.png)
