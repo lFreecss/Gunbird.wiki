@@ -14,5 +14,5 @@ While you do not enter a coin, a video will appear showing the company logo "Psi
 As soon as the player has entered the coin an screen with the start button will appear, and when you press it the screen will change to the select character menu. At this moment the player has a countdown starting with nine until zero to choose between any of the five characters
 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/Yuan.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/015.png) 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/014.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/014.png) 
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/015.png)
