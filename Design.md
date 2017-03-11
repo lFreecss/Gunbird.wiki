@@ -604,7 +604,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_12_Robot_Knight_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Town_13_Train_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Train Turret</td>
 <td>600</td>
 <td>30</td>
@@ -612,7 +612,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_13_Robot_Knight_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Town_14_Train_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Train Machine Gun</td>
 <td>400</td>
 <td>23</td>
@@ -620,7 +620,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_13_Robot_Knight_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Town_15_Machine_Gun_Wagon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun Wagon</td>
 <td>1.000</td>
 <td>150</td>
@@ -628,7 +628,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_13_Robot_Knight_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Town_16_Railbot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Railbot</td>
 <td>10.000</td>
 <td>300</td>
@@ -636,7 +636,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_13_Robot_Knight_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Town_17_Railbot_Arms.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Railbot (Arms)</td>
 <td>2.000</td>
 <td>77</td>
