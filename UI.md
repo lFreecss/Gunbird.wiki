@@ -16,3 +16,6 @@ As soon as the player has entered the coin an screen with the start button will 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/Yuan.png)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/014.png) 
 ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/015.png)
+
+# HUD
+![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/InGame.png)
