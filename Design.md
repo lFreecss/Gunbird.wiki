@@ -252,6 +252,26 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td> </td>
 </tr>
 
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Rotating Turret</td>
+<td>500</td>
+<td>2</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Armored Robot</td>
+<td>4.000</td>
+<td>88</td>
+<td>1 Power Up</td>
+<td> </td>
+</tr>
+
+
+
 </table>
 
 ##Mine level
