@@ -935,6 +935,7 @@ Gunbird is an arcade vertically scrolling shoot' them up, in which the objective
 When the player obtains a power up, their normal shot increases in number of shots and reach. The normal shot can be upgraded up to four times.
 
 ###Ash:
+Ash's normal shot starts shooting two green lasers in one shot, in his first upgrade it shoots thre, in his second it shoots four green lasers and two wave shaped lasers, and as his laser keeps being upgraded, Ash shoots progressibley more lasers and waves.
 ###Marion:
 ###Valnus:
 ###Yuan Nang:
