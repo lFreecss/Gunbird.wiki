@@ -222,6 +222,145 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 # **Analysis of each level**
 ##Jungle level
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+<td>DESCRIPTION</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Bee Drone</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Jungle Cottage A</td>
+<td>200</td>
+<td>1</td>
+<td>1 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Ace's Robot</td>
+<td>6.000</td>
+<td>92</td>
+<td>1 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Balloon</td>
+<td>500</td>
+<td>20</td>
+<td>1 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Jungle Cottage B</td>
+<td>200</td>
+<td>1</td>
+<td>1 Bomb and 5 Coins</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Machine Gun</td>
+<td>400</td>
+<td>15</td>
+<td>?</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Mini Turret</td>
+<td>200</td>
+<td>5</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Claude's Airhsip</td>
+<td>5.000</td>
+<td>92</td>
+<td>2 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Armored Robot</td>
+<td>4.000</td>
+<td>88</td>
+<td>1 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Flying Cannon</td>
+<td>500</td>
+<td>6</td>
+<td>-</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Vase</td>
+<td>12</td>
+<td>-</td>
+<td>1 Coin</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Claude's Robot</td>
+<td>6.000</td>
+<td>90</td>
+<td>3 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Robot Kinght (Phase 1)</td>
+<td>-</td>
+<td>400</td>
+<td>-</td>
+<td>BOSS</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Robot Knight (Phase 2)</td>
+<td>25.000</td>
+<td>350</td>
+<td>2 Power-Up (The Shield)</td>
+<td>BOSS</td>
+</tr>
+
+</table>
+
 ##Castle Level
 
 <table>
