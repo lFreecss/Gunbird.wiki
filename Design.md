@@ -221,7 +221,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 # **Analysis of each level**
-##Jungle level
+##Jungle Level
 
 <table>
 <tr>
@@ -230,160 +230,142 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>SCORE</td>
 <td>HIT POINTS</td>
 <td>ITEM</td>
-<td>DESCRIPTION</td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_01_Bee_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Bee Drone</td>
 <td>200</td>
 <td>1</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_02_Jungle_Cottage_A.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage A</td>
 <td>200</td>
 <td>1</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_03_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Robot</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_04_Balloon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
 <td>20</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_05_Jungle_Cottage_B.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage B</td>
 <td>200</td>
 <td>1</td>
 <td>1 Bomb and 5 Coins</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_06_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun</td>
 <td>400</td>
 <td>15</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_07_Mini_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Mini Turret</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_08_Claude_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Airhsip</td>
 <td>5.000</td>
 <td>92</td>
 <td>2 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_09_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
 <td>4.000</td>
 <td>88</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_10_Flying_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Cannon</td>
 <td>500</td>
 <td>6</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_11_The_Boss_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>The Boss Robot</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_12_Fortress_Feet.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Feet)</td>
 <td>2.000</td>
 <td>70</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_13_Fortress_Side_Guns.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Side Guns)</td>
 <td>1.000</td>
 <td>25</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_14_Flying%20Fortress_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Fortress (Phase 1)</td>
 <td>-</td>
 <td>90</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_15_Fortress_Engine.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Engine)</td>
 <td>2.000</td>
 <td>24</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_16_Fortress_Turrets.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Turrets)</td>
 <td>1.000</td>
 <td>80</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Jungle_17_Flying%20Fortress_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Fortress (Phase 2)</td>
 <td>15.000</td>
 <td>245</td>
 <td>-</td>
-<td> </td>
 </tr>
 
 </table>
