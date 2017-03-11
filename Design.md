@@ -1,3 +1,6 @@
+1. Narrative Structure
+2. Analysis of each level
+3. Gameplay
 # **Narrative Structure**
 ## **Characters**
 Gunbird has five diferent playable characters with their own abilities, motivations and personality.
