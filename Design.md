@@ -934,6 +934,18 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 Gunbird is an arcade top scroller shoot' them up, in which the objective is getting through the stage killing as much enemies inside as possible. There are five playable characters, with the same type of shots, but being different with every characer. There are three types of shots: the normal shot, the charged shot and the bomb; being the normal shot the fastest but the most weak of the three, the charged shot a slow but really strong shot, and the bomb really strong and with lot of reach, but with limited uses.
 When the player obtains a power up, their normal shot increases in number of shots and reach. The normal shot can be upgraded up to four times.
 
+<table>
+<tr>
+<td>Character</td>
+<td>Shot</td>
+<td>Information</td>
+</tr>
+
+<tr>
+<td>Ash</td>
+<td>Normal shot</td>
+<td>Cosas.</td>
+</tr>
 (John) Fonts:
 wikipedia
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
