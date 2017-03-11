@@ -511,7 +511,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Balloon</td>
 <td>500</td>
 <td>20</td>
-<td>1 Power-Up and 1 Bomb</td>
+<td>1 Power-Up or 1 Bomb</td>
 </tr>
 
 <tr>
@@ -645,7 +645,100 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Mine level
+##Mine Level
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td>Balloon</td>
+<td>500</td>
+<td>20</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_02_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Drone</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_03_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Rotating Turret</td>
+<td>500</td>
+<td>2</td>
+<td>Sometimes 1 Coin</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_04_Window_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Rail Tank</td>
+<td>5.000</td>
+<td>50</td>
+<td>1 Power-Up or 1 Bomb</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_05_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Oil Tank</td>
+<td>1.000</td>
+<td>20</td>
+<td>1 Coin</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_06_Rooftop_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Armored Airship</td>
+<td>5.000</td>
+<td>90</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_07_Chimney_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Rail Armored Robot</td>
+<td>8.000</td>
+<td>300</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Robot Shoulders</td>
+<td>3.000</td>
+<td>200</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_09_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Flying Core</td>
+<td>15.000</td>
+<td>470</td>
+<td>-</td>
+</tr>
+
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_10_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Flying Bomb</td>
+<td>500</td>
+<td>4</td>
+<td>-</td>
+</tr>
+
+</table>
+
 ##Ocean level
 
 ##Temple level 1
