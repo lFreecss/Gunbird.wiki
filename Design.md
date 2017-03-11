@@ -498,7 +498,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+##Enemies
 ##Town Level
 
 <table>
@@ -898,7 +898,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 ##Shrine (Final Level)
 
-Items:
+##Items:
 <table>
 <tr>
 <td>Item</td>
