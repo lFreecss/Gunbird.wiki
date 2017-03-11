@@ -222,7 +222,26 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 # **Analysis of each level**
 ##Jungle level
-##Town level
+##Castle Level
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>DESCRIPTION</td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Balloon</td>
+<td>4.000</td>
+<td>20</td>
+</tr>
+
+</table>
+
 ##Mine level
 ##Ocean level
 ##Train level
