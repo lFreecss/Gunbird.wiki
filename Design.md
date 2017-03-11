@@ -838,7 +838,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 </tr>
 
-
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Shooting Pole</td>
@@ -870,6 +869,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>160</td>
 <td>1 Power-Up</td>
 </tr>
+
+</table>
 
 ##Temple level 1
 ##Temple level 2
