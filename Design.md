@@ -270,3 +270,4 @@ The
 wikipedia
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
 http://www.vgmuseum.com/end/arcade/b/gb.htm
+http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm
