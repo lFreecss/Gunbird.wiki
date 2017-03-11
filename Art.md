@@ -1,4 +1,7 @@
 # **Art Style**
+## **Concept Art**
+# **Sprites**
+# **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 ### **Castle**
 ### **City**
