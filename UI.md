@@ -3,29 +3,29 @@ You cand find the [UI imatges](https://github.com/lFreecss/Gunbird/tree/master/G
 While you do not enter a coin, a video will appear showing the company logo "Psikyo", if you still don't enter the coin a gameplay will be shown introducing the principal characters.
 
 
-![](https://raw.githubusercontent.com/lFreecss/Gunbird/master/Gunbird_UI/000.png)                                        ![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/007.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/000.png)                                        ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/007.png)
 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/005.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/008.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/003.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/005.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/008.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/003.png)
 
 
 # Start & Character menu
-As soon as the player has entered the coin an screen with the start button will appear, and when you press it the screen will change to the select character menu. At this moment the player has a countdown starting with nine until zero to choose between any of the five characters
+As soon as the player has entered the coin an screen with the start button will appear, and when you press it the screen will change to the select character menu. At this moment the player has a countdown starting with nine until zero to choose between any of the five characters.
 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/Yuan.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/014.png) 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/015.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/Yuan.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/014.png) 
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/015.png)
 
 # In game
 In the HUD there are different things that we can talk about. At the top left corner we can see the score and lifes of the first player but in the case that you are the second player the same will appear on the opposite side. However, while you are playing alone the start button will be blinking at the top right corner. 
 At the left bottom there are the special ammo that the character can use to fight against enemies. At the right bottom we can find the coins that the player has entered. 
 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/InGame.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/InGame.png)
 
 # Game Over & Scores
 
 When the player has wasted all lifes in the game, he will be able to see in the screen "Game Over" and "Continue" next to a countdown. He will have nine seconds to introduce a coin before the game ends and the principal screen appear.
 
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/018.png)
-![](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_UI/scores.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/018.png)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_UI/scores.png)
