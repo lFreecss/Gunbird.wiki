@@ -937,15 +937,18 @@ When the player obtains a power up, their normal shot increases in number of sho
 <table>
 <tr>
 <td>Character</td>
-<td>Shot</td>
-<td>Information</td>
+<td>Normal Shot</td>
+<td>Charged Shot</td>
+<td>Bomb</td>
 </tr>
 
 <tr>
 <td>Ash</td>
-<td>Normal shot</td>
+<td>Es</td>
+<td>Cosas.</td>
 <td>Cosas.</td>
 </tr>
+</table>
 (John) Fonts:
 wikipedia
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
