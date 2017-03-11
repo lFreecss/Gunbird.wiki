@@ -19,7 +19,7 @@ To extract all the audio we have used the program BridgeM1 that allows to extrac
 * gunbird-009 [The Trap - From the Ancient]: This track sound in the _Final_ level.
 * gunbird-010 [Chase The Case]: This track sounds at the fight versus the _Boss_ from the levels: Castle, Jungle, Town, Mine, Ocean and Ruin.
 * gunbird-011 [High Energy]: This track sounds at the fight versus the _Boss_ from the level of the Shrine.
-* gunbird-012 [Reborn]: This track sounds at the fight versus the _Boss Majin_ at the Last Level.
+* gunbird-012 [Reborn]: This track sounds at the fight versus the _Boss Atler_ at the Last Level.
 * gunbird-013 [We Did It]: This track sounds when you complete the stage (_Stage Clear_).
 * gunbird-014 [Dreamin' Again]: This track sounds in the _Score Screen_ when you have to regist your name.
 * gunbird-015 [The Ending of Gunbird A]: This track sounds in one of the _Endings of Gunbird_ (depending on the character you choose).
@@ -125,7 +125,7 @@ Finally, this track voice is heard every time a coin is inserted:
 * gunbird-097: Robot in motion 05
 * gunbird-098: Electricity in robots
 * gunbird-099: Roar of the Dragon
-* gunbird-100: Roar of Majin
+* gunbird-100: Roar of Atler
 * gunbird-101: Charged Shot
 * gunbird-102: Unknown
 * gunbird-103: Unknown
