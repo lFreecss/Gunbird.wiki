@@ -942,6 +942,8 @@ When the player obtains a power up, their normal shot increases in number of sho
 
 ##Controls:
 The controls for this game are simple. You got a stick in the arcade machine to move in any direction, a button for executing the normal shots when being pressed once, and executing a charged shot when being held, and another button for throwing the bombs.
+
+![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 (John) Fonts:
 wikipedia
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
