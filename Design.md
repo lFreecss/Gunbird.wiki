@@ -401,7 +401,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_01_Balloon.PNG" alt="balloon" width="100" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
 <td>20</td>
@@ -410,7 +410,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_02_Castle_Mortar.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Mortar</td>
 <td>4.000</td>
 <td>20</td>
@@ -419,7 +419,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
 <td>500</td>
 <td>2</td>
@@ -428,7 +428,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_04_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
 <td>4.000</td>
 <td>88</td>
@@ -437,7 +437,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_05_Castle_Structure_A.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Structure A</td>
 <td>3.000</td>
 <td>10</td>
@@ -446,7 +446,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_06_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
 <td>200</td>
 <td>1</td>
@@ -464,7 +464,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_08_Castle%20Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Turret</td>
 <td>1.000</td>
 <td>20</td>
@@ -473,7 +473,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_09_Castle_Structure_B.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Structure B</td>
 <td>3.000</td>
 <td>25</td>
@@ -482,7 +482,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_10_Vase.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Vase</td>
 <td>-</td>
 <td>12</td>
@@ -491,7 +491,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_11_Claude's%20Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Robot</td>
 <td>6.000</td>
 <td>90</td>
@@ -500,7 +500,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_12_Robot_Knight_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot Kinght (Phase 1)</td>
 <td>-</td>
 <td>400</td>
@@ -509,7 +509,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Enemies%20Level/Castle_13_Robot_Knight_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot Knight (Phase 2)</td>
 <td>25.000</td>
 <td>350</td>
