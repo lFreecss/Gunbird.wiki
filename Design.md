@@ -237,9 +237,18 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
 <td>Balloon</td>
-<td>4.000</td>
+<td>500</td>
 <td>20</td>
 <td>1 Power-Up</td>
+<td> </td>
+</tr>
+
+<tr>
+<td><img src="http://www.hardcoregaming101.net/gunbird/character-valnus.jpg" alt="valnus" width="50" height="50"/></td>
+<td>Castle Mortar</td>
+<td>4.000</td>
+<td>20</td>
+<td>-</td>
 <td> </td>
 </tr>
 
