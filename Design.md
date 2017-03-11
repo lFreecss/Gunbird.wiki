@@ -934,49 +934,14 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 Gunbird is an arcade top scroller shoot' them up, in which the objective is getting through the stage killing as much enemies inside as possible. There are five playable characters, with the same type of shots, but being different with every characer. There are three types of shots: the normal shot, the charged shot and the bomb; being the normal shot the fastest but the most weak of the three, the charged shot a slow but really strong shot, and the bomb really strong and with lot of reach, but with limited uses.
 When the player obtains a power up, their normal shot increases in number of shots and reach. The normal shot can be upgraded up to four times.
 
-<table>
-<tr>
-<td>Character</td>
-<td>Normal Shot</td>
-<td>Charged Shot</td>
-<td>Bomb</td>
-</tr>
+###Ash:
+###Marion:
+###Valnus:
+###Yuan Nang:
+###Tetsu:
 
-<tr>
-<td>Ash</td>
-<td>Es</td>
-<td>Cosas.</td>
-<td>Cosas.</td>
-</tr>
-
-<tr>
-<td>Marion</td>
-<td>Es</td>
-<td>Cosas.</td>
-<td>Cosas.</td>
-</tr>
-
-<tr>
-<td>Valnus</td>
-<td>Es</td>
-<td>Cosas.</td>
-<td>Cosas.</td>
-</tr>
-
-<tr>
-<td>Yuan Nang</td>
-<td>Es</td>
-<td>Cosas.</td>
-<td>Cosas.</td>
-</tr>
-
-<tr>
-<td>Tetsu</td>
-<td>Es</td>
-<td>Cosas.</td>
-<td>Cosas.</td>
-</tr>
-</table>
+##Controls:
+The controls for this game are simple. You got a stick in the arcade machine to move in any direction, a button for executing the normal shots when being pressed once, and executing a charged shot when being held, and another button for throwing the bombs.
 (John) Fonts:
 wikipedia
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
