@@ -867,7 +867,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Ship Main Turret</td>
 <td>10.000</td>
 <td>275</td>
-<td>-</td>
+<td>?</td>
 </tr>
 
 <tr>
@@ -888,9 +888,11 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Temple level 1
-##Temple level 2
-##Shrine level (final level)
+##Ruins
+
+##Shrine
+
+##Shrine (Final Level)
 
 Items:
 <table>
