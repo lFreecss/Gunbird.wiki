@@ -831,6 +831,14 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_08_Robot_Shoulders.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Drone</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_09_Robot_Machineguns.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Turret</td>
 <td>800</td>
