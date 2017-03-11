@@ -230,6 +230,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>NAME</td>
 <td>SCORE</td>
 <td>HIT POINTS</td>
+<td>ITEM</td>
 <td>DESCRIPTION</td>
 </tr>
 
@@ -238,6 +239,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Balloon</td>
 <td>4.000</td>
 <td>20</td>
+<td>1 Power-Up</td>
+<td> </td>
 </tr>
 
 </table>
