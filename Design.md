@@ -941,7 +941,7 @@ When the player obtains a power up, their normal shot increases in number of sho
 ###Tetsu:
 
 ##Controls:
-The controls for this game are simple. You got a stick in the arcade machine to move in any direction, a "fire" button for executing the normal shots when being pressed once, and executing a charged shot when being held, and "bomb" button for throwing bombs. As it can be seen in the photo below, this game can be played cooperatively, being the controls for the second player exactly the same as the player one.
+The controls for this game are simple. You got a stick in the arcade machine to move in any direction, a "fire" button for executing the normal shots when being pressed once, and executing a charged shot when being held and released, and "bomb" button for throwing bombs. As it can be seen in the photo below, this game can be played cooperatively, being the controls for the second player exactly the same as player one's controls.
 
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 (John) Fonts:
