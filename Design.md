@@ -1454,10 +1454,10 @@ His charged shot is a big energy ball, which takes a lot of time to get charged 
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_00.gif" alt="coin" width="115" height="175"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_01.gif" alt="coin" width="115" height="175"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_02.gif" alt="coin" width="115" height="175"/>
+<br>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_03.gif" alt="coin" width="115" height="175"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_05.gif" alt="coin" width="115" height="175"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_06.gif" alt="coin" width="115" height="175"/>
-<br>
 ###Marion:
 Marion's normal shot starts shooting one blue laser, and as she gets upgrades, she starts shooting more lasers in every direction and homing stars that are directed straight where enemies are. In her charged shot she shoots her rabbit, which doesn't cover much but hits much harder than a normal shot. When Marion tiggers her bomb she shoots several boomerang shaped shots in every direction.
 ###Valnus:
