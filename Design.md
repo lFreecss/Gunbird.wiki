@@ -1065,8 +1065,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Small Statue</td>
 <td>Statue that gives a coin to the player when destroyed.</td>
 <td>500</td>
-<td>?</td>
-<td>coin</td>
+<td>10</td>
+<td>1 Coin</td>
 </tr>
 
 <tr>
@@ -1075,7 +1075,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>This machinegun shoots several pellets at the player from a pilar.</td>
 <td>1.000</td>
 <td>10</td>
-<td>Sometimes 1 Coin</td>
+<td>Sometimes 1 Power-Up</td>
 </tr>
 
 <tr>
@@ -1120,7 +1120,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>This airship shoots a lot of pellets directly at the player.</td>
 <td>5.000</td>
 <td>?</td>
-<td>-</td>
+<td>100</td>
 </tr>
 
 <tr>
@@ -1129,7 +1129,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>This airship shoots pellets in every direction.</td>
 <td>5.000</td>
 <td>?</td>
-<td>-</td>
+<td>100</td>
 </tr>
 
 <tr>
@@ -1137,7 +1137,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>MIDBOSS: The Boss Airship</td>
 <td>She shoots pellets forward and releases her rocket arms at the end of the fight.</td>
 <td>5.000</td>
-<td>?</td>
+<td>200</td>
 <td>-</td>
 </tr>
 
@@ -1145,8 +1145,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_13_The_Boss_Airship_Rocket.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Boss Airship (Rocket)</td>
 <td>The rocket arms of the boss' airship shoot pellets at every direction except forward.</td>
-<td>?</td>
-<td>?</td>
+<td>0</td>
+<td>800</td>
 <td>-</td>
 </tr>
 
@@ -1165,7 +1165,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Two little flying totems that apear when the big one is defeated.</td>
 <td>7.000</td>
 <td>?</td>
-<td>-</td>
+<td>1 Power-Up</td>
 </tr>
 
 <tr>
@@ -1232,7 +1232,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Shooting Wall</td>
 <td>DESCRIPTION</td>
 <td>1.000</td>
-<td>?</td>
+<td>20</td>
 <td>-</td>
 </tr>
 
@@ -1287,7 +1287,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>DESCRIPTION</td>
 <td>7.900</td>
 <td>?</td>
-<td>?</td>
+<td>1 Power-Up</td>
 </tr>
 
 <tr>
@@ -1305,7 +1305,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>DESCRIPTION</td>
 <td>6.000</td>
 <td>?</td>
-<td>?</td>
+<td>1 Power-Up</td>
 </tr>
 
 <tr>
@@ -1401,7 +1401,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>DESCRIPTION</td>
 <td>10.000</td>
 <td>170</td>
-<td>-</td>
+<td>1 Power-Up and 1 Bomb</td>
 </tr>
 
 <tr>
@@ -1437,7 +1437,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>DESCRIPTION</td>
 <td>5.000</td>
 <td>255</td>
-<td>-</td>
+<td>1 Power-Up</td>
 </tr>
 
 <tr>
@@ -1446,7 +1446,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>DESCRIPTION</td>
 <td>0</td>
 <td>170</td>
-<td>-</td>
+<td>1 Power-Up</td>
 </tr>
 
 <tr>
