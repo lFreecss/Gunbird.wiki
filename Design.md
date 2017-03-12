@@ -1343,7 +1343,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_01_Flying_Breastplate.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Flying Breastplate</td>
-<td>DESCRIPTION</td>
+<td>It appears at the beginning of the level, there are easy to destroy. They have one cannon with which they shoot</td>
 <td>500</td>
 <td>4</td>
 <td>-</td>
@@ -1352,7 +1352,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_02_Sarcophagus.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Sarcophagus</td>
-<td>DESCRIPTION</td>
+<td>They are not-moving objectives and they can't shoot. If the player destroys it they can get a power-up</td>
 <td>2.000</td>
 <td>16</td>
 <td>2 Power-Up or 1 Bomb</td>
@@ -1361,7 +1361,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_03_The_Trump_Robot_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 1)</td>
-<td>DESCRIPTION</td>
+<td>The first phase against Trump's brothers. Easy to destroy and advance to the next phase.</td>
 <td>5.000</td>
 <td>170</td>
 <td>-</td>
@@ -1371,7 +1371,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_04_The_Trump_Robot_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 2)</td>
-<td>DESCRIPTION</td>
+<td>In the second phase the robot gets a gatling, and shoots faster than before.</td>
 <td>5.000</td>
 <td>170</td>
 <td>-</td>
@@ -1380,7 +1380,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_05_The_Trump_Robot_Phase_3.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 3)</td>
-<td>DESCRIPTION</td>
+<td>The robot rides in a platform with two cannons and shoot big shots.</td>
 <td>5.000</td>
 <td>170</td>
 <td>-</td>
@@ -1389,7 +1389,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_06_The_Trump_Robot_Phase_4.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 4)</td>
-<td>DESCRIPTION</td>
+<td>The fourth phase is like the second, robot gets an another machine gun </td>
 <td>5.000</td>
 <td>170</td>
 <td>-</td>
@@ -1398,7 +1398,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_07_The_Trump_Robot_Phase_5.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 5)</td>
-<td>DESCRIPTION</td>
+<td>At the last one phase, the robot gets in a big platform with four gatlings and. When u destroy it Trump's brothers surrender.</td>
 <td>10.000</td>
 <td>170</td>
 <td>1 Power-Up and 1 Bomb</td>
@@ -1407,7 +1407,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_08_The_Trump_Robot_Aerial.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Aerial)</td>
-<td>DESCRIPTION</td>
+<td>They are a small enemies that only appear in the fourth and fifht phase, they spin and shoot </td>
 <td>500</td>
 <td>10</td>
 <td>-</td>
@@ -1416,7 +1416,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_09_Atler_Seal.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler Seal</td>
-<td>DESCRIPTION</td>
+<td>The seal where Alter is located, the final boss</td>
 <td>10.000</td>
 <td>165</td>
 <td>-</td>
@@ -1425,7 +1425,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_10_Atler.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler</td>
-<td>DESCRIPTION</td>
+<td>The last boss, when the player defeat him can choose between two end</td>
 <td>32.000</td>
 <td>350</td>
 <td>-</td>
@@ -1434,7 +1434,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_11_Atler_Magic_Pointed_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Pointed Stone)</td>
-<td>DESCRIPTION</td>
+<td>These enemies are created from paper pages, the don't shoot but they are big and the move fast</td>
 <td>5.000</td>
 <td>255</td>
 <td>1 Power-Up</td>
@@ -1443,7 +1443,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_12_Atler_Magic_Prism.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Prism)</td>
-<td>DESCRIPTION</td>
+<td>This enemie is created from paper pages, he only shoots </td>
 <td>0</td>
 <td>170</td>
 <td>1 Power-Up</td>
@@ -1452,7 +1452,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_13_Atler_Magic_Bird.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Bird)</td>
-<td>DESCRIPTION</td>
+<td>These enemies are created from paper pages, they are 5 and shoots in twos.</td>
 <td>2.000</td>
 <td>20</td>
 <td>?</td>
