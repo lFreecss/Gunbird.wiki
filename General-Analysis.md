@@ -1,5 +1,4 @@
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo.jpg)
-
 _Gunbird cabinet sign_
 
 # **Genre**
