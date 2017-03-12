@@ -1293,7 +1293,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_11_Stone_Fish_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Fish (Stone)</td>
-<td>Stone from the fish that launches at he player.</td>
+<td>Stone from the fish that launches itself at he player.</td>
 <td>300</td>
 <td>?</td>
 <td>-</td>
@@ -1302,7 +1302,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_12_Stone_Robot.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Robot</td>
-<td>This boss has two discs behind it that shoot at every direction in a circular pattern.</td>
+<td>This boss has two discs behind it that shoot in every direction in a circular pattern.</td>
 <td>8.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1320,7 +1320,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_14_Stone_Eye.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Eye</td>
-<td>This huge eyeball surrounds itself with little balls to defensd itself from the player. It can shoot a lot of pellets when its mouth appears, and less pellets when its eye appears instead.</td>
+<td>This huge eyeball surrounds itself with little balls to defend itself from the player. It can shoot a lot of pellets when its mouth appears, and less pellets when its eye appears instead.</td>
 <td>10.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1356,7 +1356,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_18_Dragon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 4: Dragon</td>
-<td>It moves from left to right and viceversa, and shoots really fast pellets in two different patterns at a time: stictly forward and forward in a circular way.</td>
+<td>It moves from left to right and vice versa, and shoots really fast pellets in two different patterns at a time: stictly forward and forward in a circular way.</td>
 <td>10.000</td>
 <td>?</td>
 <td>-</td>
@@ -1388,7 +1388,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_02_Sarcophagus.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Sarcophagus</td>
-<td>They are not-moving objectives and they can't shoot anything. If the player destroys them, they can get a power-up.</td>
+<td>They are non-moving objectives and they can't shoot anything. If the player destroys them, they can get a power-up.</td>
 <td>2.000</td>
 <td>16</td>
 <td>2 Power-Up or 1 Bomb</td>
@@ -1416,7 +1416,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_05_The_Trump_Robot_Phase_3.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 3)</td>
-<td>The robot rides in a platform with two cannons and shoot really big pellets.</td>
+<td>The robot rides in a platform with two cannons and it shoots really big pellets.</td>
 <td>5.000</td>
 <td>170</td>
 <td>-</td>
@@ -1434,7 +1434,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_07_The_Trump_Robot_Phase_5.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Phase 5)</td>
-<td>At the last phase, the robot gets in a big platform with four gatlings and when the player destroys it, the Trump surrenders.</td>
+<td>At the last phase, the robot gets in a big platform with four gatling guns and when the player destroys it, the Trump surrenders.</td>
 <td>10.000</td>
 <td>170</td>
 <td>1 Power-Up and 1 Bomb</td>
@@ -1443,7 +1443,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_08_The_Trump_Robot_Aerial.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Aerial)</td>
-<td>They are small enemies that only appear in the fourth and fifht phase, they spin and shoot bullets. </td>
+<td>They are small enemies that only appear in the fourth and fifth phase, they spin and shoot bullets. </td>
 <td>500</td>
 <td>10</td>
 <td>-</td>
@@ -1461,7 +1461,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_10_Atler.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler</td>
-<td>The last boss, when the player defeats him, he can choose between two endings in the solo mode.</td>
+<td>The final boss. When the player defeats him, he can choose between two endings in the solo mode.</td>
 <td>32.000</td>
 <td>350</td>
 <td>-</td>
@@ -1470,7 +1470,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_11_Atler_Magic_Pointed_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Pointed Stone)</td>
-<td>These enemies are created from paper pages, they don't shoot anything, but they are big and they move fast.</td>
+<td>These enemies are created from paper pages, they don't shoot anything, but they are big and move fast.</td>
 <td>5.000</td>
 <td>255</td>
 <td>1 Power-Up</td>
@@ -1488,7 +1488,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Sanctuary_13_Atler_Magic_Bird.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Bird)</td>
-<td>These enemies are created from paper pages, they are 5 and shoots in twos.</td>
+<td>These enemies are created from paper pages, they are created five at a time, and shoot two pellets one after another.</td>
 <td>2.000</td>
 <td>20</td>
 <td>?</td>
