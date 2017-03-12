@@ -9,11 +9,19 @@ You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 ### **Castle**
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png)
 ### **Jungle**
+You can check the map of this
 ### **Mine**
+You can check the map of this
 ### **Ocean**
+You can check the map of this
 ### **Town**
+You can check the map of this
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
+You can check the map of this
 ### **Inside Ruins**
+You can check the map of this
 ### **Final Level: The Sanctuary**
+You can check the map of this
