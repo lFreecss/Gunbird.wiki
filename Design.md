@@ -1266,7 +1266,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_08_Rotating_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Stone</td>
-<td>DESCRIPTION</td>
+<td>Several stones that rotate arround the first phase of this level's boss. They shoot a lot of pellets at the player.</td>
 <td>800</td>
 <td>12</td>
 <td>-</td>
@@ -1275,7 +1275,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_09_Dragon_Stone_Head.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 1: Dragon Stone Head</td>
-<td>DESCRIPTION</td>
+<td>This dragon head shoots forward three pellets at a time.</td>
 <td>5.200</td>
 <td>?</td>
 <td>-</td>
@@ -1284,7 +1284,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_10_Stone_Fish.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Fish</td>
-<td>DESCRIPTION</td>
+<td>This fish shoots two to three pelets at a time in erratic patterns. It also summons a brown stone.</td>
 <td>7.900</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1293,7 +1293,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_11_Stone_Fish_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Fish (Stone)</td>
-<td>DESCRIPTION</td>
+<td>Stone from the fish that launches at he player.</td>
 <td>300</td>
 <td>?</td>
 <td>-</td>
@@ -1302,7 +1302,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_15_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 3: Skull</td>
-<td>DESCRIPTION</td>
+<td>This boss shoots lots of pellets really quickly in two diferent patterns: in two lines directly forward and forward in a circular pattern.</td>
 <td>6.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1311,7 +1311,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_16_Little_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 3: Little Skulls</td>
-<td>DESCRIPTION</td>
+<td>Weak little skulls that the big skull summons. Thy shoot one to two pellets at a time.</td>
 <td>1.000</td>
 <td>?</td>
 <td>-</td>
@@ -1320,7 +1320,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_18_Dragon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 4: Dragon</td>
-<td>DESCRIPTION</td>
+<td>It moves from left to right and viceversa, and shoots really fast pellets in two different patterns at a time: stictly forward and forward in a circular way.</td>
 <td>10.000</td>
 <td>?</td>
 <td>-</td>
