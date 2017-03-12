@@ -34,13 +34,13 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="yuannang" width="600" height="100"/></td>
 <td>Yuan Nang</td>
-<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character named Sun Wukong, from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot as a reference to said tale. She doesn't want to make a wish to the genie, she only wants to beat up enemies. She is voiced by Naoko Matsui.</td>
+<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character named Sun Wukong, from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot as a reference to said tale. She doesn't really want to make a wish to the genie, she only wants to beat up enemies. She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="tetsu" width="600" height="100"/></td>
 <td>Tetsu</td>
-<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
+<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
 </tr>
 </table>
 
