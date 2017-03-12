@@ -10,7 +10,10 @@ We weren't able to find detailed information about the concept art of the videog
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Artwork2.jpg)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Artwork1.jpg)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/enemy_characters.jpg)
+
+_Gunbird artwork_
 ### PCB Manual
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/PCB%20Manual/Gunbird_Manual_x.jpg)![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/PCB%20Manual/PCB.JPG)
 ### Instruction Material
 ### Promotion Material
 # **Sprites**
