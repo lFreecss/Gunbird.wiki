@@ -18,7 +18,6 @@ The game uses the 1st Generation Psikyo Hardware structured in:
 * **Sound**: Z80A + YM2610 or LZ8420M (Z80 core) + YMF286-K
 * **Custom Chips**: PS2001B, PS3103, PS3204, PS3305
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/s1945_pcb.jpg)
-
 _Hardware_
 
 Monitor:
