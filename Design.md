@@ -1064,7 +1064,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_04_Small_Statue.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Small Statue</td>
 <td>DESCRIPTION</td>
-<td>?</td>
+<td>500</td>
 <td>?</td>
 <td>-</td>
 </tr>
@@ -1231,7 +1231,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_04_Shooting_Wall.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Shooting Wall</td>
 <td>DESCRIPTION</td>
-<td>?</td>
+<td>1.000</td>
 <td>?</td>
 <td>-</td>
 </tr>
@@ -1294,7 +1294,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_11_Stone_Fish_Stone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Fish (Stone)</td>
 <td>DESCRIPTION</td>
-<td>?</td>
+<td>300</td>
 <td>?</td>
 <td>-</td>
 </tr>
@@ -1312,7 +1312,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_16_Little_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 3: Little Skulls</td>
 <td>DESCRIPTION</td>
-<td>?</td>
+<td>1.000</td>
 <td>?</td>
 <td>-</td>
 </tr>
