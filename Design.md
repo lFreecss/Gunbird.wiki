@@ -1470,6 +1470,14 @@ Marion's normal shot starts shooting one blue laser, and as she gets upgrades, s
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_06.gif" alt="coin" width="145" height="205"/>
 ###Valnus:
 When Valnus triggers in his normal shot, he starts shooting four blue lasers. In his first upgrade his lasers get thicker, and as he keeps upgrading he he gets more lasers and he starts shooting two green lasers that come out of his side. In his charged shot, Valnus streches his arms forward, and when he triggers his bomb, he shoots four green lasers in every cardinal direction during three seconds, getting super armor* in the process. Valnus has some of the best firepower in the game.
+<br><br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_01.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_02.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_03.gif" alt="coin" width="145" height="205"/>
+<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_04.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_05.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_06.gif" alt="coin" width="145" height="205"/>
 ###Yuan Nang:
 Yuan Nang’s normal shot without any uprades shoots two green lasers. The normal shot with one upgrade shoots three lasers, and it can shoot up until six lasers and two blue swords in the final upgrade. When Yuan Nang activates her charged shot, she flings forward her stuff, and when she releases her bomb, she sends a lot of clones of herself flying through the whole screen. Because of her raw power, she is a very good character for new players.
 ###Tetsu:
