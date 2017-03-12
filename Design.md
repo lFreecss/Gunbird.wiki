@@ -3,7 +3,7 @@
 3. [Gameplay](https://github.com/lFreecss/Gunbird/wiki/Design#gameplay)
 
 # **Narrative Structure**
-1.1. (Characters)[https://github.com/lFreecss/Gunbird/wiki/Design#characters]
+1.1. [Characters](https://github.com/lFreecss/Gunbird/wiki/Design#characters)
 1.2. [Non playable characters](https://github.com/lFreecss/Gunbird/wiki/Design#non-playable-characters)
 1.3. Endings
 ## **Characters**
