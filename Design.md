@@ -265,7 +265,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_04_Balloon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
-<td>20</td>
+<td>25</td>
 <td>1 Power-Up</td>
 </tr>
 
@@ -281,7 +281,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_06_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun</td>
 <td>400</td>
-<td>15</td>
+<td>30</td>
 <td>-</td>
 </tr>
 
@@ -313,7 +313,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_10_Flying_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Cannon</td>
 <td>500</td>
-<td>6</td>
+<td>20</td>
 <td>-</td>
 </tr>
 
@@ -766,15 +766,15 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
-<td>20</td>
+<td>25</td>
 <td>1 Power-Up</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Tornado</td>
+<td>Torpedo</td>
 <td>200</td>
-<td>1</td>
+<td>5</td>
 <td>-</td>
 </tr>
 
@@ -782,7 +782,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
 <td>500</td>
-<td>2</td>
+<td>3</td>
 <td>-</td>
 </tr>
 
@@ -838,7 +838,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
 <td>200</td>
-<td>1</td>
+<td>2</td>
 <td>-</td>
 </tr>
 
