@@ -19,7 +19,12 @@ _PCB Manual_
 ### Instruction Material
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Instruction_Card1_x.jpg)![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Instruction_Card2_x.jpg)
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Sticker_x.jpg)
+
+_Instruction Material_
 ### Promotion Material
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Promotion%20Material/Gunbird_Flyer1_x.jpg)
+
+_Promotion Material_
 # **Sprites**
 In order to get the sprites we used the program [VirtualDub](http://www.virtualdub.org/) combined with [Paint.NET](http://www.getpaint.net/index.html) to transform files into .png
 
