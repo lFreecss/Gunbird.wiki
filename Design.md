@@ -1449,7 +1449,8 @@ When the player obtains a power up, their normal shot increases in number of sho
 
 ###Ash:
 Ash's normal shot starts shooting two green lasers in one shot, in his first upgrade it shoots three, in his second it shoots four green lasers and two ring shaped lasers, and as his notmal shot keeps being upgraded, Ash progressively shoots more lasers and ring shots.
-His charged shot is a big energy ball, which takes a lot of time to get charged and his bomb is a slow explosion that doesn't cover as much terrain as other characters' bombs. He is the fastest character in the game and he also hits the hardest.
+His charged shot is a big energy ball, which takes a lot of time to get charged and his bomb is a slow explosion that doesn't cover as much terrain as other characters' bombs. He is the fastest character in the game and he also hits the hardest.<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_00.gif" alt="coin" width="115" height="175"/>
 ###Marion:
 Marion's normal shot starts shooting one blue laser, and as she gets upgrades, she starts shooting more lasers in every direction and homing stars that are directed straight where enemies are. In her charged shot she shoots her rabbit, which doesn't cover much but hits much harder than a normal shot. When Marion tiggers her bomb she shoots several boomerang shaped shots in every direction.
 ###Valnus:
