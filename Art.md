@@ -3,6 +3,9 @@ Gunbird art mood is based in the steampunk category. The futuristic idea of the 
 
 ## **_Concept Art_**
 # **Sprites**
+In order to get the sprites we used the program [VirtualDub](http://www.virtualdub.org/) combined with [Paint.NET](http://www.getpaint.net/index.html) to transform files into .png
+
+You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES)
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 ### **Castle**
