@@ -1141,7 +1141,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Inside Ruins
+### Inside Ruins
 
 <table>
 <tr>
