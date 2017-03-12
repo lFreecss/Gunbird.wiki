@@ -66,8 +66,6 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 </tr>
 </table>
 
-## **Endings**
-
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
 
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
@@ -228,7 +226,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 # **Analysis of each level**
 ##Enemies
-##Jungle Level
+###Jungle Level
 
 <table>
 <tr>
@@ -395,7 +393,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Castle Level
+###Castle Level
 
 <table>
 <tr>
@@ -534,7 +532,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-##Town Level
+###Town Level
 
 <table>
 <tr>
@@ -702,7 +700,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Mine Level
+###Mine Level
 
 <table>
 <tr>
@@ -816,7 +814,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Ocean level
+###Ocean level
 
 <table>
 <tr>
@@ -974,7 +972,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Outside Ruins
+###Outside Ruins
 
 <table>
 <tr>
@@ -1281,7 +1279,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##The Sanctuary (Final Level)
+###The Sanctuary (Final Level)
 
 <table>
 <tr>
