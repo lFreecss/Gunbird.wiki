@@ -75,21 +75,21 @@ The plotline consists about the main characters obtaining the magic mirror with 
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
 ###Endings:
-* [Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings)  
-* [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) 
-* [Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) 
-* [Yung Nang's endings](https://github.com/lFreecss/Gunbird/wiki/Design#yuan-nangs-endings) 
-* [Tetsu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#tetsus-endings) 
-* [Ash & Marion ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--marion-ending) 
-* [Ash & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--valnus-ending) 
-* [Ash & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--yung-nang-ending) 
-* [Ash & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--tetsu-ending)
-* [Marion & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--valnus-ending) 
-* [Marion & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--yung-nang-ending) 
-* [Marion & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--tetsu-ending) 
-* [Valnus & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--yung-nang-ending)
-* [Valnus & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--tetsu-ending) 
-* [Yung Nang & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#yung-nang--tetsu-ending)
+* [Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings) (Ending 1 & 2)   
+* [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) (Ending 3 & 4)   
+* [Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) (Ending 5 & 6)    
+* [Yung Nang's endings](https://github.com/lFreecss/Gunbird/wiki/Design#yuan-nangs-endings) (Ending 7 & 8)   
+* [Tetsu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#tetsus-endings) (Ending 9 & 10)   
+* [Ash & Marion ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--marion-ending) (Ending 11)   
+* [Ash & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--valnus-ending) (Ending 12)
+* [Ash & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--yung-nang-ending) (Ending 13)
+* [Ash & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--tetsu-ending) (Ending 14)
+* [Marion & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--valnus-ending) (Ending 15)
+* [Marion & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--yung-nang-ending) (Ending 16)
+* [Marion & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--tetsu-ending) (Ending 17)
+* [Valnus & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--yung-nang-ending) (Ending 18)
+* [Valnus & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--tetsu-ending) (Ending 19)
+* [Yung Nang & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#yung-nang--tetsu-ending) (Ending 20)
 
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
@@ -106,7 +106,7 @@ If the player chooses "Meet a beautiful woman", the genie transforms himself int
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash2-7.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Marion's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-choice.png)
 ### Ending 3
@@ -115,13 +115,14 @@ If the player chooses "Make a wish", the genie grants Marion the wish to become 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion1-9.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ### Ending 4
 If the player chooses "Let Bunny make a wish", the bunny becomes the king of the universe.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion2-9.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Valnus' endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-choice.png)
 ### Ending 5
@@ -129,14 +130,14 @@ If the player chooses "Obey the army's command", the Imperial Russia takes over 
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus1-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus1-2.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ### Ending 6
 If the player chooses "Make a wish", Valnus becomes a human being and has a happy life for the rest of his existence.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus2-4.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Yuan Nang's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-choice.png)
 ### Ending 7
@@ -145,13 +146,14 @@ If the player chooses to stop fighting the genie, Atler becomes Yuan Nang's foll
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-b1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang1-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang1-4.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ### Ending 8
 If the player chooses to keep on fighting, the genie dies and Yuan Nang is forced to become the new genie.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang2-3.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Tetsu's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu-choice.png)
 ### Ending 9
@@ -160,13 +162,14 @@ If the player chooses "Wish for love", Tetsu's dead pupil and boyfriend revives.
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu1-7.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ### Ending 10
 If the player chooses "Wish for something special", Tetsu wishes to have a young body and he becomes even more muscular then before.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-2.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-8.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ## Ash & Marion ending
 ### Ending 11
 In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to become Ash's girlfriend, but he isn't interested, as he only likes little girls.
@@ -176,7 +179,7 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash9.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash11.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
-
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Ash & Valnus ending
 ### Ending 12
 In the cooperative ending of Ash and Valnus, Ash wishes to become great adventurers of the universe.
@@ -184,6 +187,7 @@ In the cooperative ending of Ash and Valnus, Ash wishes to become great adventur
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus9.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Ash & Yung Nang ending
 ### Ending 13
 In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think for a while.
@@ -193,6 +197,7 @@ In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think 
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang9.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Ash & Tetsu ending
 ### Ending 14
 In the cooperative ending of Ash and Tetsu, their wishes of having a handsome boyfriend and a space rocket get mixed.
@@ -200,6 +205,7 @@ In the cooperative ending of Ash and Tetsu, their wishes of having a handsome bo
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu5.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Marion & Valnus ending
 ### Ending 15
 In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she ends up conquering the world and becoming the queen.
@@ -209,6 +215,7 @@ In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she end
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus8.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Marion & Yung Nang ending
 ### Ending 16
 In the cooperative ending of Marion and Yuan Nang, they start arguing about the wish so the bunny wishes for them to stop fighting.
@@ -218,6 +225,7 @@ In the cooperative ending of Marion and Yuan Nang, they start arguing about the 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang6.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Marion & Tetsu ending
 ### Ending 17
 In the cooperative ending of Marion and Tetsu, they start arguing about the wish and The Trump sneak up behind them to wish the strongest robot in the world, which helps them conquer the world in three hours.
@@ -228,12 +236,14 @@ In the cooperative ending of Marion and Tetsu, they start arguing about the wish
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu10.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu11.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Valnus & Yung Nang ending
 ### Ending 18
 In the cooperative ending of Valnus and Yuan Nang, Yuan Nang wishes to be the strongest person in the world and becomes a Super Saiyan, which is a reference to _Dragon Ball Z_.
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang8.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Valnus & Tetsu ending
 ### Ending 19
 In the cooperative ending of Valnus and Tetsu, Tetsu wishes for Valnus to become a human being, but runs off when he gets disapointed of Valnus' phisical aparience.
@@ -243,6 +253,7 @@ In the cooperative ending of Valnus and Tetsu, Tetsu wishes for Valnus to become
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu9.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ##Yung Nang & Tetsu ending
 ### Ending 20
 In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, but they regret it four billion years later, when the earth is no more.
@@ -252,6 +263,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 # **Analysis of each level**
 ##Enemies
 ###Jungle Level
