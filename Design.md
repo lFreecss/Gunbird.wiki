@@ -896,7 +896,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
-<td>DESCRIPTION</td>
+<td>Small turret that moves through the water and spins to the character location shooting one slow bullet at a time.</td>
 <td>500</td>
 <td>3</td>
 <td>-</td>
@@ -905,7 +905,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Boat</td>
-<td>DESCRIPTION</td>
+<td>Middle sized boat that fires several bullets at a time. It has a small cannon at the top that also shoots at the player.</td>
 <td>1.000</td>
 <td>60</td>
 <td>1 Bomb or 1 Power-Up</td>
@@ -914,7 +914,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_05_Turret_Tower.png" alt="valnus" width="75" height="75"/></td>
 <td>Turret Tower</td>
-<td>DESCRIPTION</td>
+<td>A non-moving enemy that shoots bullets in every direction.</td>
 <td>2.000</td>
 <td>50</td>
 <td>1 Power-Up</td>
@@ -923,7 +923,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_06_Dock_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Dock Turret</td>
-<td>DESCRIPTION</td>
+<td>Small turret that doesn't move and spins to the character location shooting one slow bullet at a time.</td>
 <td>400</td>
 <td>15</td>
 <td>-</td>
@@ -932,7 +932,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_07_Dock_Building.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Dock Building</td>
-<td>DESCRIPTION</td>
+<td>The only purpose of this building is the one to be destroyed by the player to obtain coins.</td>
 <td>800</td>
 <td>55</td>
 <td>5 Coins</td>
@@ -941,7 +941,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Airship</td>
-<td>DESCRIPTION</td>
+<td>Flying ship that shoots a lot of bullets wherever the player is in the moment that in shoots them.</td>
 <td>5.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -950,7 +950,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Gunner</td>
-<td>DESCRIPTION</td>
+<td>Small machine that apears from the right or the left of the screen, shoots one pellet at the player, and goes offscreen.</td>
 <td>400</td>
 <td>8</td>
 <td>-</td>
@@ -959,7 +959,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
-<td>DESCRIPTION</td>
+<td>Small machine that appears from the top of the screen, shoots a pellet at the player and goes away offscreen.</td>
 <td>200</td>
 <td>2</td>
 <td>-</td>
@@ -968,7 +968,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_11_Ship_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Turret</td>
-<td>DESCRIPTION</td>
+<td>Turret in a big ship that spins to the location where the player is and shoots two pellets. </td>
 <td>800</td>
 <td>30</td>
 <td>-</td>
@@ -977,7 +977,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_12_Ship_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Cannon</td>
-<td>DESCRIPTION</td>
+<td>Cannon that goes in and out of the ship, shooting pellets to the player.</td>
 <td>2.000</td>
 <td>28</td>
 <td>-</td>
@@ -986,7 +986,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_13_Ship_Shooting_Pole.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Shooting Pole</td>
-<td>DESCRIPTION</td>
+<td>Pole that opens and closes its machine guns' compartiments and shoots at the player.</td>
 <td>5.000</td>
 <td>165</td>
 <td>1 Power-Up</td>
@@ -995,7 +995,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_14_Main_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ship Main Turret</td>
-<td>DESCRIPTION</td>
+<td>This turret, like the pole of the ship, opens and closes its gun compartiments and shoots at the player</td>
 <td>10.000</td>
 <td>275</td>
 <td>?</td>
@@ -1004,7 +1004,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_15_Pterodactile_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Pterodactile Robot</td>
-<td>DESCRIPTION</td>
+<td>Robot that appears once the ship is destroyed. It emerges from the same ship when it opens up. It flies away while it shoots at the player with the cannons it has in its wings.</td>
 <td>10.000</td>
 <td>375</td>
 <td>-</td>
@@ -1013,7 +1013,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_16_Pterodactile_Robot_Wing.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Pterodactile Robot (Wing)</td>
-<td>DESCRIPTION</td>
+<td>The wings of the pterodactile shoot a lot of bullets from the cannons it has. It is recomended to destroy them first, before killing the boss to avoid lots of pellets.</td>
 <td>4.000</td>
 <td>160</td>
 <td>1 Power-Up</td>
