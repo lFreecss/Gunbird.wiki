@@ -1,4 +1,7 @@
-[IMAGEN CABINET]
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo.jpg)
+
+_Gunbird cabinet sign_
+
 # **Genre**
 As we mentioned in our presentation page, Gunbird is a vertical scrolling shoot'em up game released in **Japanese** arcades in 1994 by **Psikyo**. A vertical scrolling shoot'em up is a video game genre that scrolls the game in a single direction while the character you controlcan move around the screen. The character has to shoot all the enemies who try to kill him/her while he/she dodge the enemy attacks, the acquaintance "**_run and gun_**".
 
@@ -15,13 +18,18 @@ The game uses the 1st Generation Psikyo Hardware structured in:
 * **CPU**: 68EC020 + PIC16C57 [Optional MCU]
 * **Sound**: Z80A + YM2610 or LZ8420M (Z80 core) + YMF286-K
 * **Custom Chips**: PS2001B, PS3103, PS3204, PS3305
-[IMAGEN CHIP]
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/s1945_pcb.jpg)
+
+_Hardware_
 
 Monitor:
 * **Orientation**: Vertical
 * **Type**: Raster: Standard Resolution
-[IMAGEN RESOLUTION]
 * **CRT**: Color
+
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Resolution.png)
+
+_Standard Resolution_
 
 Controls:
 * **Number of simultaneous Players**: 2
@@ -30,11 +38,13 @@ Controls:
 * **Control Panel Layout**: Multiple Player
 * **Joystick**: 8-way
 * **Buttons**: 2 [FireBomb]
-[IMAGEN BOTONES]
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo%20(2).jpg)
+_Buttons_
 
 Cabinet style:
 Upright/Standard
-[IMAGEN CABINET]
+![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
+_Cabinet machine_
 
 
 # **History of the game**
@@ -51,7 +61,7 @@ Gunbird has been re-released multiple times.
 Versions:
 
 * **Arcade**: Japan, Psikyo, 1994
-![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo%20(1).jpg)
 _Recreative machine_
 
 * **Sega Saturn**: Japan, Atlus, December 1995
