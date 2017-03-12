@@ -22,7 +22,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="600" height="100"/></td>
 <td>Marion</td>
-<td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by Marion, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. She aspires to be a great witch and create magic land. She is voiced by Chiharu Tanaka.</td>
+<td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by her, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. She aspires to be a great witch and create magic land. She is voiced by Chiharu Tanaka.</td>
 </tr>
 
 <tr>
@@ -34,7 +34,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-yuannang.jpg" alt="yuannang" width="600" height="100"/></td>
 <td>Yuan Nang</td>
-<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character named Sun Wukong, from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot and uses swords as her sub-weapon.  Because of her raw power, she is a very good character for new players. She is voiced by Naoko Matsui.</td>
+<td>Yuan Nang is a brave monkey warrior, whose design is a parody to the character named Sun Wukong, from the classical Chinese tale, "Journey to the West". She extens her staff as her charged shot as a reference to said tale. She doesn't want to make a wish to the genie, she only wants to beat up enemies. She is voiced by Naoko Matsui.</td>
 </tr>
 
 <tr>
