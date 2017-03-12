@@ -78,7 +78,7 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-08.png)
 ### **Final Level: The Sanctuary**
 
-As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet redfor lava anb blue lapislazuli to represent the final hallway.
+As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet red for lava anb blue lapislazuli to represent the final hallway.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
