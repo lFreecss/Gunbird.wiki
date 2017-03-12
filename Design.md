@@ -1490,6 +1490,14 @@ Yuan Nang’s normal shot without any uprades shoots two green lasers. The norma
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_06.gif" alt="coin" width="145" height="205"/>
 ###Tetsu:
 He starts shooting two long lasers in his unupgraded normal shot, following with four lasers in his first upgrade, eight in his second upgrade, up to ten lasers at a time and two to four missiles that launch straight forward, in his final upgrade. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once.
+<br><br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_01.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_02.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_03.gif" alt="coin" width="145" height="205"/>
+<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_04.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_05.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Tetsu_06.gif" alt="coin" width="145" height="205"/>
 
 *Super armor: State of a character in which it is invincible during some frames The character can have super armor during a special attack, for example.
 ##Controls:
