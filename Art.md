@@ -62,20 +62,20 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area. In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
-<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-09.png)
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-20.png)
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
 
 The level is set in the Maya temples, located on the outskirts of the villages. It uses mainly a combination of gray and green to represent a building in uniformity with the nature and brown ahead towards the entrance to the temple.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
-<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-08.png)
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-09.png)
 ### **Inside Ruins**
 
 Inside the temple the color doesn't change much from the outside. The building continues to blend gray and green but applies darker colors to express depth.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
-<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-08.png)
 ### **Final Level: The Sanctuary**
 
 As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet redfor lava anb blue lapislazuli to represent the final hallway.
