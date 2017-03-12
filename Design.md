@@ -1506,8 +1506,8 @@ The controls for this game are simple. You got a stick in the arcade machine to 
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 (John) Fonts:
 
-https://en.wikipedia.org/wiki/Gunbird
-http://www.hardcoregaming101.net/gunbird/gunbird.htm
-http://www.vgmuseum.com/end/arcade/b/gb.htm
-http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm
-https://hiveminer.com/flickr_hvmnd.cgi?method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
+https://en.wikipedia.org/wiki/Gunbird <br>
+http://www.hardcoregaming101.net/gunbird/gunbird.htm<br>
+http://www.vgmuseum.com/end/arcade/b/gb.htm<br>
+http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm<br>
+https://hiveminer.com/flickr_hvmnd.cgi?method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic<br>
