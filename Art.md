@@ -17,7 +17,7 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 ### **Ocean**
 You can check the map of this
 ### **Town**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png)
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
 You can check the map of this
