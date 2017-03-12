@@ -78,7 +78,17 @@ The plotline consists about the main characters obtaining the magic mirror with 
 [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) - 
 [Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) -
 [Yung Nang's endings](https://github.com/lFreecss/Gunbird/wiki/Design#yuan-nangs-endings) -
-[Tetsu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#tetsus-endings) <br>
+[Tetsu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#tetsus-endings) -
+[Ash & Marion ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--marion-ending) -
+[Ash & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--valnus-ending) -
+[Ash & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--yung-nang-ending) -
+[Ash & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#ash--tetsu-ending) -
+[Marion & Valnus ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--valnus-ending) -
+[Marion & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--yung-nang-ending) -
+[Marion & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#marion--tetsu-ending) -
+[Valnus & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--yung-nang-ending) -
+[Valnus & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--tetsu-ending) -
+[Yung Nang & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#yung-nang--tetsu-ending)
 
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
