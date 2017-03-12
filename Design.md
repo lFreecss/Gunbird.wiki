@@ -289,7 +289,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_01_Bee_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Bee Drone</td>
-<td>A simple enemy who dies with one shoot</td>
+<td>A simple enemy who dies with one shoot.</td>
 <td>200</td>
 <td>1</td>
 <td>-</td>
@@ -298,7 +298,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_02_Jungle_Cottage_A.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage A</td>
-<td>NAME</td>
+<td>it's a structure that gives a bonus when the player destroy it.</td>
 <td>200</td>
 <td>1</td>
 <td>1 Power-Up</td>
@@ -307,7 +307,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_03_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Robot</td>
-<td>NAME</td>
+<td>A robot which has two gatlings </td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -316,7 +316,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_04_Balloon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Balloon</td>
-<td>NAME</td>
+<td></td>
 <td>500</td>
 <td>25</td>
 <td>1 Power-Up</td>
@@ -325,7 +325,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_05_Jungle_Cottage_B.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage B</td>
-<td>NAME</td>
+<td>An another simple structure that gives a power-up when it's destroyed</td>
 <td>200</td>
 <td>1</td>
 <td>1 Bomb and 5 Coins</td>
@@ -334,7 +334,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_06_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun</td>
-<td>NAME</td>
+<td>Not-moving Gatling. It shoots a lot of bullets in a short time </td>
 <td>400</td>
 <td>30</td>
 <td>-</td>
@@ -343,7 +343,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_07_Mini_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Mini Turret</td>
-<td>NAME</td>
+<td>A small turret that moves in an horitzontal way</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
@@ -352,7 +352,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_08_Claude_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Airhsip</td>
-<td>NAME</td>
+<td>A spacecraft which has two canons</td>
 <td>5.000</td>
 <td>92</td>
 <td>2 Power-Up</td>
@@ -370,7 +370,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_10_Flying_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Cannon</td>
-<td>NAME</td>
+<td>A flying enemy </td>
 <td>500</td>
 <td>20</td>
 <td>-</td>
