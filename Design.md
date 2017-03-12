@@ -439,7 +439,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ###Castle Level
 
 <table>
@@ -746,7 +746,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ###Mine Level
 
 <table>
@@ -860,7 +860,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ###Ocean level
 
 <table>
@@ -1018,7 +1018,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ###Outside Ruins
 
 <table>
@@ -1185,7 +1185,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ### Inside Ruins
 
 <table>
@@ -1325,7 +1325,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ###The Sanctuary (Final Level)
 
 <table>
@@ -1457,7 +1457,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
 ##Items:
 <table>
 <tr>
