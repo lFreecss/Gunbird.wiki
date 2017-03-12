@@ -48,6 +48,12 @@ The level is set in the Maya temples, located on the outskirts of the villages. 
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
 ### **Inside Ruins**
+
+Inside the temple the color doesn't change much from the outside. The building continues to blend gray and green but applies darker colors to express depth.
+
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
 ### **Final Level: The Sanctuary**
+
+As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet redfor lava anb blue lapislazuli to represent the final hallway.
+
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
