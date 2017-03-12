@@ -1,4 +1,5 @@
 You cand find the [UI imatges](https://github.com/lFreecss/Gunbird/tree/master/Wiki%20Files/Gunbird_UI) in our repository.
+You can check all of the UI sprites [here](https://github.com/lFreecss/Gunbird/tree/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Interface-Fonts).
 
 While you do not enter a coin, a video will appear showing the company logo "Psikyo", if you still don't enter the coin a gameplay will be shown introducing the main characters.
 
