@@ -59,7 +59,7 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-18.png)
 ### **Town**
 
-This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area.In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
+This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area. In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-20.png)
@@ -79,3 +79,5 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet redfor lava anb blue lapislazuli to represent the final hallway.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
+
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
