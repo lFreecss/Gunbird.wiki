@@ -8,7 +8,10 @@ In order to get the sprites we used the program [VirtualDub](http://www.virtuald
 You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES)
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
+First of all, when we have chosen a character, the system randomly selects one of the **five** possible maps. During the game, we will only play in a total of **four**, chosen at random.
+
 ### **Castle**
+
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png).
 ### **Jungle**
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png).
