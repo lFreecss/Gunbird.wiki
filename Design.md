@@ -956,7 +956,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>Claude's Robot</td>
 <td>6.000</td>
 <td>92</td>
-<td>Bomb</td>
+<td>1 Bomb</td>
 </tr>
 
 <tr>
