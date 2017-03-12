@@ -61,6 +61,7 @@ Versions:
 
 * **Arcade**: Japan, Psikyo, 1994
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo%20(1).jpg)
+
 _Recreative machine_
 
 * **Sega Saturn**: Japan, Atlus, December 1995
