@@ -27,6 +27,8 @@ The combination of jungle with the steampunk machinery represent the overexploit
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png).
 ### **Mine**
+
+The mine is a level represented as a traditional workplace using a variety of shades of brown and adding sprites of workers to the map. As we mentioned before, this level also have steampunk machines theme.
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png).
 ### **Ocean**
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sea/Background/Background%20Sea.png).
