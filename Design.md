@@ -76,7 +76,7 @@ The plotline consists about the main characters obtaining the magic mirror with 
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
 [Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings) - 
 [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) - 
-[Valnu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) -
+[Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) -
 [Yung Nang's endings](https://github.com/lFreecss/Gunbird/wiki/Design#yuan-nangs-endings) -
 [Tetsu's endings](https://github.com/lFreecss/Gunbird/wiki/Design#tetsus-endings) <br>
 
@@ -155,6 +155,7 @@ If the player chooses "Wish for something special", Tetsu wishes to have a young
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbtetsu2-8.png)
 
+## Ash & Marion ending
 ### Ending 11
 In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to become Ash's girlfriend, but he isn't interested, as he only likes little girls.
 
@@ -164,12 +165,14 @@ In the cooperative ending of Ash and Marion, Marion asks the genie to grow up to
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash11.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-ash14.png)
 
+##Ash & Valnus ending
 ### Ending 12
 In the cooperative ending of Ash and Valnus, Ash wishes to become great adventurers of the universe.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-valnus9.png)
+##Ash & Yung Nang ending
 ### Ending 13
 In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think for a while.
 
@@ -178,12 +181,14 @@ In the cooperative ending of Ash and Yuan Nang, they accidentally wish to think 
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-yuannang9.png)
+##Ash & Tetsu ending
 ### Ending 14
 In the cooperative ending of Ash and Tetsu, their wishes of having a handsome boyfriend and a space rocket get mixed.
 
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-tetsu5.png)
+##Marion & Valnus ending
 ### Ending 15
 In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she ends up conquering the world and becoming the queen.
 
@@ -192,6 +197,7 @@ In the cooperative ending of Marion and Valnus, Marion tricks Valnus and she end
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-valnus8.png)
+##Marion & Yung Nang ending
 ### Ending 16
 In the cooperative ending of Marion and Yuan Nang, they start arguing about the wish so the bunny wishes for them to stop fighting.
 
@@ -200,6 +206,7 @@ In the cooperative ending of Marion and Yuan Nang, they start arguing about the 
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang4.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-yuannang6.png)
+##Marion & Tetsu ending
 ### Ending 17
 In the cooperative ending of Marion and Tetsu, they start arguing about the wish and The Trump sneak up behind them to wish the strongest robot in the world, which helps them conquer the world in three hours.
 
@@ -209,12 +216,13 @@ In the cooperative ending of Marion and Tetsu, they start arguing about the wish
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu10.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbmarion-tetsu11.png)
+##Valnus & Yung Nang ending
 ### Ending 18
 In the cooperative ending of Valnus and Yuan Nang, Yuan Nang wishes to be the strongest person in the world and becomes a Super Saiyan, which is a reference to _Dragon Ball Z_.
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang1.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang6.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-yuannang8.png)
-
+##Valnus & Tetsu ending
 ### Ending 19
 In the cooperative ending of Valnus and Tetsu, Tetsu wishes for Valnus to become a human being, but runs off when he gets disapointed of Valnus' phisical aparience.
 
@@ -223,7 +231,7 @@ In the cooperative ending of Valnus and Tetsu, Tetsu wishes for Valnus to become
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu7.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbvalnus-tetsu9.png)
-
+##Yung Nang & Tetsu ending
 ### Ending 20
 In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, but they regret it four billion years later, when the earth is no more.
 
