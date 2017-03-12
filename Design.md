@@ -22,7 +22,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-marion.jpg" alt="marion" width="600" height="100"/></td>
 <td>Marion</td>
-<td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by Marion, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. She aspires to be a great witch and create witch city. She is voiced by Chiharu Tanaka.</td>
+<td>Marion is a 13 year old English Witch. She has a pet bunny who is sometimes abused by Marion, using him as a weapon in her charged shot. She uses a broom to fly and shoots lasers and homing stars at her enemies. She aspires to be a great witch and create magic land. She is voiced by Chiharu Tanaka.</td>
 </tr>
 
 <tr>
