@@ -465,7 +465,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_02_Castle_Mortar.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Mortar</td>
-<td>Some machine guns in the castle of the stage that shoot a lot of big pellets in every direction.</td>
+<td>Some machine guns in the castle of this stage that shoot a lot of big pellets in every direction.</td>
 <td>4.000</td>
 <td>20</td>
 <td>-</td>
@@ -573,7 +573,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_14_Robot_Knight_Shield.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot Knight (Shield)</td>
-<td>This shield olso serves as a defense for the knight boss.</td>
+<td>This shield also serves as a defense for the knight boss.</td>
 <td>0</td>
 <td>100</td>
 <td>2 Power-Up</td>
@@ -596,7 +596,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
-<td>DESCRIPTION</td>
+<td>Weak enemy that shoots four bullets and moves forward at a slow pace.</td>
 <td>500</td>
 <td>25</td>
 <td>1 Power-Up or 1 Bomb</td>
@@ -605,7 +605,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_02_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
-<td>DESCRIPTION</td>
+<td>Small turret that stands still and spins to the character location shooting one slow bullet at a time.</td>
 <td>500</td>
 <td>2</td>
 <td>-</td>
@@ -614,7 +614,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_03_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
-<td>DESCRIPTION</td>
+<td>Slow strong robot, that shots a lot of bullets at the player.</td>
 <td>4.000</td>
 <td>88</td>
 <td>1 Power-Up</td>
@@ -623,7 +623,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_04_Window_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Window Cannon</td>
-<td>DESCRIPTION</td>
+<td>Small window which shoots at the player a pellet when it opens.</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
@@ -632,7 +632,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_05_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
-<td>DESCRIPTION</td>
+<td>It moves quickly forward, but it doesn't shoot bullets and it's somewhat easy to avoid.</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
@@ -641,7 +641,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_06_Rooftop_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rooftop Cannon</td>
-<td>DESCRIPTION</td>
+<td>A cannon in a rooftop of a building that shoots at the player.</td>
 <td>200</td>
 <td>10</td>
 <td>1 Coin</td>
@@ -650,7 +650,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_07_Chimney_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Chimney Cannon</td>
-<td>DESCRIPTION</td>
+<td>Like the rooftop cannon, it shoots at the player in a set location, but it shoots at every direction.</td>
 <td>200</td>
 <td>10</td>
 <td>1 Coin</td>
@@ -659,7 +659,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_08_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Gunner</td>
-<td>DESCRIPTION</td>
+<td>Small machine that apears from the right or the left of the screen, shoots one pellet at the player, and goes offscreen.</td>
 <td>400</td>
 <td>8</td>
 <td>-</td>
@@ -668,7 +668,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_09_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
-<td>DESCRIPTION</td>
+<td>Small machine that appears from the top of the screen, shoots a pellet at the player and goes away offscreen.</td>
 <td>200</td>
 <td>2</td>
 <td>-</td>
@@ -678,7 +678,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_10_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Robot</td>
-<td>DESCRIPTION</td>
+<td>A robot piloted by Ace from The Trump, which has two gatlings to shoot at the player.</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -687,7 +687,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src= "https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_11_Claude_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Robot</td>
-<td>DESCRIPTION</td>
+<td>A robot piloted by Ace from The Trump, which has two gatlings to shoot at the player.</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -696,7 +696,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_12_The_Boss_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>The Boss Robot</td>
-<td>DESCRIPTION</td>
+<td>The robot piloted by the boss of The Trump. It is slow, but shoots a lot of pellets in front of it.</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -705,7 +705,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_13_Train_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Train Turret</td>
-<td>DESCRIPTION</td>
+<td>Turret in the train that spins to the location where the player is and shoots two pellets.</td>
 <td>600</td>
 <td>30</td>
 <td>-</td>
@@ -714,7 +714,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_14_Train_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Train Machine Gun</td>
-<td>DESCRIPTION</td>
+<td>A machine gun in the train that shoots at every direction.</td>
 <td>400</td>
 <td>20</td>
 <td>-</td>
@@ -723,7 +723,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_15_Machine_Gun_Wagon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun Wagon</td>
-<td>DESCRIPTION</td>
+<td>This compartiment of the train shoots a lot of pellets wherever the player is.</td>
 <td>1.000</td>
 <td>150</td>
 <td>-</td>
@@ -732,7 +732,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_16_Railbot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Railbot</td>
-<td>DESCRIPTION</td>
+<td>A boss that emerges from the destroyed train. It runs away from the player while shooting bullets with his arms that he extends.</td>
 <td>10.000</td>
 <td>300</td>
 <td>-</td>
@@ -741,7 +741,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Town_17_Railbot_Arms.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Railbot (Arms)</td>
-<td>DESCRIPTION</td>
+<td>Railbot extends his arms to the player, shooting bullets from them.</td>
 <td>2.000</td>
 <td>77</td>
 <td>1 Power-Up</td>
