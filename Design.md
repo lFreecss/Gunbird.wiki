@@ -1203,7 +1203,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_01_Weak_Defense_Pilars.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Weak Defense Pilars</td>
-<td>DESCRIPTION</td>
+<td>This pillars attack with one bullet at a time, but there’s a lot of them at the start of the level.</td>
 <td>1.000</td>
 <td>8</td>
 <td>-</td>
@@ -1212,7 +1212,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_02_Defense_Pilars.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 1: Defense Pilars</td>
-<td>DESCRIPTION</td>
+<td>This midboss attacks in different patterns depending in how many pilars are left.</td>
 <td>2.000</td>
 <td>210</td>
 <td>2 Power-Up or 1 Bomb and 1 Power-Up</td>
@@ -1221,7 +1221,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_03_Flying_Mines.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Mines</td>
-<td>DESCRIPTION</td>
+<td>This mines shoot big pellets in every direction whenever the player destroys them.</td>
 <td>800</td>
 <td>10</td>
 <td>-</td>
@@ -1230,7 +1230,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_04_Shooting_Wall.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Shooting Wall</td>
-<td>DESCRIPTION</td>
+<td>It shoots a lot of pellets at the player at once.</td>
 <td>1.000</td>
 <td>20</td>
 <td>-</td>
@@ -1239,7 +1239,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_05_Strong_Pilar.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 2: Strong Pilar</td>
-<td>DESCRIPTION</td>
+<td>This part of the second midboss shoots some pellets forward while moving.</td>
 <td>2.000</td>
 <td>33</td>
 <td>1 Power-Up</td>
@@ -1248,7 +1248,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_06_Coffin.png" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 2: Coffin</td>
-<td>DESCRIPTION</td>
+<td>This part of the second midboss also shoots some pellets forward, but standing still.</td>
 <td>0</td>
 <td>60</td>
 <td>-</td>
@@ -1257,7 +1257,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_07_Flame_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 2: Flame Skull</td>
-<td>DESCRIPTION</td>
+<td>This part of the second midboss shoots a lot of pellets forward while moving.</td>
 <td>8.000</td>
 <td>140</td>
 <td>-</td>
