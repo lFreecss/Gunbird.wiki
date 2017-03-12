@@ -298,7 +298,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_02_Jungle_Cottage_A.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage A</td>
-<td>it's a structure that gives a bonus when the player destroy it.</td>
+<td>It's a structure that gives a bonus when the player destroys it.</td>
 <td>200</td>
 <td>1</td>
 <td>1 Power-Up</td>
@@ -307,7 +307,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_03_Ace_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Robot</td>
-<td>A robot which has two gatlings </td>
+<td>A robot which has two gatlings to shoot at the player.</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -316,7 +316,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_04_Balloon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Balloon</td>
-<td></td>
+<td>Weak enemy that shoots four bullets and moves forward at a slow pace.</td>
 <td>500</td>
 <td>25</td>
 <td>1 Power-Up</td>
@@ -325,7 +325,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_05_Jungle_Cottage_B.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Jungle Cottage B</td>
-<td>An another simple structure that gives a power-up when it's destroyed</td>
+<td>Another simple structure that gives the player a power-up when it's destroyed.</td>
 <td>200</td>
 <td>1</td>
 <td>1 Bomb and 5 Coins</td>
@@ -334,7 +334,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_06_Machine_Gun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Machine Gun</td>
-<td>Not-moving Gatling. It shoots a lot of bullets in a short time </td>
+<td>A not-moving Gatling that shoots a lot of bullets in a short time.</td>
 <td>400</td>
 <td>30</td>
 <td>-</td>
@@ -343,7 +343,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_07_Mini_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Mini Turret</td>
-<td>A small turret that moves in an horitzontal way</td>
+<td>A small turret that moves in an horitzontal way.</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
@@ -352,7 +352,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_08_Claude_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Airhsip</td>
-<td>A spacecraft which has two canons</td>
+<td>A spacecraft which has two canons to shoot at the player. It flies in and offscreen frequently.</td>
 <td>5.000</td>
 <td>92</td>
 <td>2 Power-Up</td>
@@ -361,7 +361,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_09_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
-<td>NAME</td>
+<td>Slow strong robot, that shots a lot of bullets at the playeer.</td>
 <td>4.000</td>
 <td>88</td>
 <td>1 Power-Up</td>
@@ -370,7 +370,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_10_Flying_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Flying Cannon</td>
-<td>A flying enemy </td>
+<td>Small machine that apears from the right or the left of the screen, shoots one pellet at the player, and goes offscreen.</td>
 <td>500</td>
 <td>20</td>
 <td>-</td>
@@ -379,7 +379,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_11_The_Boss_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>The Boss Robot</td>
-<td>NAME</td>
+<td>The robot piloted by the boss of The Trump. It is slow, but shoots a lot of pellets in front of it. </td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
@@ -388,7 +388,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_12_Fortress_Feet.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Feet)</td>
-<td>NAME</td>
+<td>Feet of a robot that go in and out, shooting at the player.</td>
 <td>2.000</td>
 <td>70</td>
 <td>-</td>
@@ -397,7 +397,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_13_Fortress_Side_Guns.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Side Guns)</td>
-<td>NAME</td>
+<td>Some guns of the Fortress robot.</td>
 <td>1.000</td>
 <td>25</td>
 <td>-</td>
@@ -406,7 +406,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_14_Flying%20Fortress_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Fortress (Phase 1)</td>
-<td>NAME</td>
+<td>In this phase, the fortress robot stand still while shooting at the player.</td>
 <td>0</td>
 <td>90</td>
 <td>-</td>
@@ -415,7 +415,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_15_Fortress_Engine.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Engine)</td>
-<td>NAME</td>
+<td>The engine of the fortress.</td>
 <td>2.000</td>
 <td>24</td>
 <td>-</td>
@@ -424,7 +424,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_16_Fortress_Turrets.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Fortress (Turrets)</td>
-<td>NAME</td>
+<td>This turrets shoot at the player while maintaining the fortress floating.</td>
 <td>1.000</td>
 <td>80</td>
 <td>-</td>
@@ -433,7 +433,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_17_Flying%20Fortress_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Fortress (Phase 2)</td>
-<td>NAME</td>
+<td>In this phase, the fortress starts to fly.</td>
 <td>15.000</td>
 <td>245</td>
 <td>-</td>
@@ -941,7 +941,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Ace's Airship</td>
-<td>Flying ship that shoots a lot of bullets wherever the player is in the moment that in shoots them.</td>
+<td>Flying ship that shoots a lot of bullets wherever the player is at the moment that it shoots them.</td>
 <td>5.000</td>
 <td>92</td>
 <td>1 Power-Up</td>
