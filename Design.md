@@ -289,7 +289,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_01_Bee_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Bee Drone</td>
-<td>NAME</td>
+<td>A simple enemy who dies with one shoot</td>
 <td>200</td>
 <td>1</td>
 <td>-</td>
