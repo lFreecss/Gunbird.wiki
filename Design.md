@@ -1302,7 +1302,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_12_Stone_Robot.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Robot</td>
-<td>-</td>
+<td>This boss has two discs behind it that shoot at every direction in a circular pattern.</td>
 <td>8.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1319,8 +1319,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_14_Stone_Eye.png" alt="valnus" width="75" height="75"/></td>
-<td>BOSS 3: Stone Eye</td>
-<td>-</td>
+<td>BOSS 2: Stone Eye</td>
+<td>This huge eyeball surrounds itself with little balls to defense itself from the player. It can shoot a lot of pellets when its mouth appears, and less pellets when its eye appears instead.</td>
 <td>10.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
