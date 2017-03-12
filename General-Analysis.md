@@ -13,14 +13,15 @@ Making a brief reminder of the past of videogames, specifically this genre, the 
 The popularity of shoot'em up stood out in the 80's considered as their golden age. However, in the early 90's, the shooter genre became too common and overexploited. In addition, the popularity of the new 16-bit games began so, to maintain their popularity, they had to create a new type of shoot'em up: **Bullet Hell**, where the player had to fight against an exaggerated number of enemies and improve their ability to reaction. In particular, Gunbird only highlighted in its manga theme and for being one of the first videogames to include a homosexual character and a pedophile man but it had good reviews and great ratings.
 
 # **Technical Profile**
-The game uses the 1st Generation Psikyo Hardware structured in:
+**The game uses the 1st Generation Psikyo Hardware structured in**:
 * **CPU**: 68EC020 + PIC16C57 [Optional MCU]
 * **Sound**: Z80A + YM2610 or LZ8420M (Z80 core) + YMF286-K
 * **Custom Chips**: PS2001B, PS3103, PS3204, PS3305
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/s1945_pcb.jpg)
+
 _Hardware_
 
-Monitor:
+**Monitor**:
 * **Orientation**: Vertical
 * **Type**: Raster: Standard Resolution
 * **CRT**: Color
@@ -29,7 +30,7 @@ Monitor:
 
 _Standard Resolution_
 
-Controls:
+**Controls**:
 * **Number of simultaneous Players**: 2
 * **Maximum number of player**: 2
 * **Gameplay**: Joint
@@ -39,7 +40,7 @@ Controls:
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/General%20Analysis/Gunbird_-_1994_-_Psikyo%20(2).jpg)
 _Buttons_
 
-Cabinet style:
+**Cabinet style**:
 Upright/Standard
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
 _Cabinet machine_
