@@ -74,7 +74,7 @@ The game's plotline is diferent with every character of the game and there are t
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
-[Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings) - 
+<center>[Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings) - 
 [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) - 
 [Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) -
 [Yung Nang's endings](https://github.com/lFreecss/Gunbird/wiki/Design#yuan-nangs-endings) -
@@ -89,7 +89,7 @@ The plotline consists about the main characters obtaining the magic mirror with 
 [Valnus & Yung Nang ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--yung-nang-ending) -
 [Valnus & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#valnus--tetsu-ending) -
 [Yung Nang & Tetsu ending](https://github.com/lFreecss/Gunbird/wiki/Design#yung-nang--tetsu-ending)
-
+</center>
 ##Ash's endings
 ![](http://www.vgmuseum.com/end/arcade/b/gbash-choice.png)
 ### Ending 1
