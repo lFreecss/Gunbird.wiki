@@ -892,7 +892,146 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 
-##Ruins
+##Outside Ruins
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td>Drone</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Balloon</td>
+<td>500</td>
+<td>20</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Rotating Turret</td>
+<td>500</td>
+<td>2</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Pilar Machinegun</td>
+<td>1.000</td>
+<td>10</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src=" " alt="valnus" width="75" height="75"/></td>
+<td>Pilar</td>
+<td>800</td>
+<td>18</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_06_Dock_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Claude's Robot</td>
+<td>6.000</td>
+<td>92</td>
+<td>Bomb</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_07_Dock_Building.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Armored Robot</td>
+<td>4.000</td>
+<td>88</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Torpedo</td>
+<td>200</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Ace's Airship</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Claude's Airship</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_11_Ship_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>The Boss Airship</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_12_Ship_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td>The Boss Airship (Rocket)</td>
+<td>2.000</td>
+<td>28</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_13_Ship_Shooting_Pole.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Flying Totem (Phase 1)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_14_Main_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Flying Totem (Phase 2)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_15_Pterodactile_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Goldem Flying Totem (Phase 3)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_16_Pterodactile_Robot_Wing.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Stone Cube</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+</table>
 
 ##Shrine
 
