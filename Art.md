@@ -39,7 +39,7 @@ In this map you can see two different parts. On the one hand, the exterior area 
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png).
 
-<br><br><center> <img src="http://www.hardcoregaming101.net/gunbird/gunbird1-01.png" border=0> </center> 
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png)
 ### **Jungle**
 
 The combination of jungle with the steampunk machinery represent the overexploitation of a landscape by humans where predominate green vegetation and brown asphalt. It maintains a good balance of representation of a different level in comparison to the town. A place where humans don't live but where they are.
