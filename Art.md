@@ -14,7 +14,11 @@ We weren't able to find detailed information about the concept art of the videog
 _Gunbird artwork_
 ### PCB Manual
 ![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/PCB%20Manual/Gunbird_Manual_x.jpg)![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/PCB%20Manual/PCB.JPG)
+
+_PCB Manual_
 ### Instruction Material
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Instruction_Card1_x.jpg)![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Instruction_Card2_x.jpg)
+![](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Art%20wiki/Instruction%20Material/GunBird_Sticker_x.jpg)
 ### Promotion Material
 # **Sprites**
 In order to get the sprites we used the program [VirtualDub](http://www.virtualdub.org/) combined with [Paint.NET](http://www.getpaint.net/index.html) to transform files into .png
