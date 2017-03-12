@@ -1311,7 +1311,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_13_Stone_Sphere.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Sphere</td>
-<td></td>
+<td>Boss that rarely appears, similar to the stone eye.</td>
 <td>10.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1320,7 +1320,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_14_Stone_Eye.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Eye</td>
-<td>This huge eyeball surrounds itself with little balls to defense itself from the player. It can shoot a lot of pellets when its mouth appears, and less pellets when its eye appears instead.</td>
+<td>This huge eyeball surrounds itself with little balls to defensd itself from the player. It can shoot a lot of pellets when its mouth appears, and less pellets when its eye appears instead.</td>
 <td>10.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
@@ -1347,7 +1347,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_17_Stone_Tanookie.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 3: Tanookie</td>
-<td>-</td>
+<td>Another rare boss that doesn't usually appear.</td>
 <td>12.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
