@@ -1451,15 +1451,23 @@ When the player obtains a power up, their normal shot increases in number of sho
 Ash's normal shot starts shooting two green lasers in one shot, in his first upgrade it shoots three, in his second it shoots four green lasers and two ring shaped lasers, and as his notmal shot keeps being upgraded, Ash progressively shoots more lasers and ring shots.
 His charged shot is a big energy ball, which takes a lot of time to get charged and his bomb is a slow explosion that doesn't cover as much terrain as other characters' bombs. He is the fastest character in the game and he also hits the hardest.
 <br><br>
-<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_00.gif" alt="coin" width="145" height="205"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_01.gif" alt="coin" width="145" height="205"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_02.gif" alt="coin" width="145" height="205"/>
-<br>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_03.gif" alt="coin" width="145" height="205"/>
+<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_04.gif" alt="coin" width="145" height="205"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_05.gif" alt="coin" width="145" height="205"/>
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Ash_06.gif" alt="coin" width="145" height="205"/>
 ###Marion:
 Marion's normal shot starts shooting one blue laser, and as she gets upgrades, she starts shooting more lasers in every direction and homing stars that are directed straight where enemies are. In her charged shot she shoots her rabbit, which doesn't cover much but hits much harder than a normal shot. When Marion tiggers her bomb she shoots several boomerang shaped shots in every direction.
+<br><br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_01.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_02.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_03.gif" alt="coin" width="145" height="205"/>
+<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_04.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_05.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Marion_06.gif" alt="coin" width="145" height="205"/>
 ###Valnus:
 When Valnus triggers in his normal shot, he starts shooting four blue lasers. In his first upgrade his lasers get thicker, and as he keeps upgrading he he gets more lasers and he starts shooting two green lasers that come out of his side. In his charged shot, Valnus streches his arms forward, and when he triggers his bomb, he shoots four green lasers in every cardinal direction during three seconds, getting super armor* in the process. Valnus has some of the best firepower in the game.
 ###Yuan Nang:
