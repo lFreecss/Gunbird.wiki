@@ -390,7 +390,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
 <td>500</td>
-<td>20</td>
+<td>25</td>
 <td>1 Power-Up</td>
 </tr>
 
@@ -406,7 +406,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
 <td>500</td>
-<td>2</td>
+<td>3</td>
 <td>-</td>
 </tr>
 
@@ -414,7 +414,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_04_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
 <td>4.000</td>
-<td>88</td>
+<td>288</td>
 <td>1 Power-Up</td>
 </tr>
 
@@ -430,7 +430,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_06_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Drone</td>
 <td>200</td>
-<td>1</td>
+<td>2</td>
 <td>-</td>
 </tr>
 
@@ -438,7 +438,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_07_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
 <td>200</td>
-<td>1</td>
+<td>5</td>
 <td>-</td>
 </tr>
 
@@ -446,7 +446,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_08_Castle%20Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Castle Turret</td>
 <td>1.000</td>
-<td>20</td>
+<td>45</td>
 <td>-</td>
 </tr>
 
@@ -470,7 +470,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_11_Claude's%20Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Robot</td>
 <td>6.000</td>
-<td>92</td>
+<td>240</td>
 <td>3 Power-Up</td>
 </tr>
 
