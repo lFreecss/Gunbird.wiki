@@ -43,6 +43,9 @@ This level represents a chase or a race in a train. The map is divided in two pa
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
+
+The level is set in the Maya temples, located on the outskirts of the villages. It uses mainly a combination of gray and green to represent a building in uniformity with the nature and brown ahead towards the entrance to the temple.
+
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
 ### **Inside Ruins**
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
