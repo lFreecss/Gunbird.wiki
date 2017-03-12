@@ -1104,7 +1104,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_07_Flame_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 2: Flame Skull</td>
 <td>8.000</td>
-<td>140/td>
+<td>140</td>
 <td>-</td>
 </tr>
 
