@@ -928,6 +928,14 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Small Statue</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Pilar Machinegun</td>
 <td>1.000</td>
@@ -1159,6 +1167,113 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </table>
 
 ##The Sanctuary (Final Level)
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td>Flying Breastplate</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Big Statue</td>
+<td>?</td>
+<td>?</td>
+<td>2 Power-Up or 1 Bomb</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Machine Gun 1)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Machine Gun 2)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Machine Gun 3)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Machine Gun 4)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src=" " alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Helix)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_06_Dock_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Pedestal</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_07_Dock_Building.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Atler</td>
+<td>32.000</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Magic Pointed Stone</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Magic Prism</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Magic Bird</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+</table>
 
 ##Items:
 <table>
