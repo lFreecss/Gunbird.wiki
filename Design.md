@@ -757,6 +757,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td>IMAGE</td>
 <td>NAME</td>
+<td>Decription</td>
 <td>SCORE</td>
 <td>HIT POINTS</td>
 <td>ITEM</td>
@@ -765,6 +766,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Balloon</td>
+<td>Weak enemy that shoots four bullets and moves forward at a slow pace.</td>
 <td>500</td>
 <td>25</td>
 <td>1 Power-Up</td>
@@ -773,6 +775,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
+<td>It moves quickly forward, but it doesn't shoot bullets and it's somewhat easy to acoid..</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
