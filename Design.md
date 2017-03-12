@@ -1187,7 +1187,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Big Statue</td>
+<td>Sarcophagus</td>
 <td>2.000</td>
 <td>16</td>
 <td>2 Power-Up or 1 Bomb</td>
