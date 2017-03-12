@@ -887,7 +887,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
-<td>It moves quickly forward, but it doesn't shoot bullets and it's somewhat easy to acoid..</td>
+<td>It moves quickly forward, but it doesn't shoot bullets and it's somewhat easy to avoid.</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
