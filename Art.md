@@ -9,19 +9,19 @@ You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 ### **Castle**
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png)
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png).
 ### **Jungle**
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png)
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png).
 ### **Mine**
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png)
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png).
 ### **Ocean**
 You can check the map of this
 ### **Town**
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png)
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
 You can check the map of this
 ### **Inside Ruins**
 You can check the map of this
 ### **Final Level: The Sanctuary**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
