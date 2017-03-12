@@ -40,7 +40,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-tetsu.jpg" alt="tetsu" width="600" height="100"/></td>
 <td>Tetsu</td>
-<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. Part of his motivation is find the wishing mirror to resurect his dead lover.</td>
+<td>Tetsu is an homosexual 60 year old martial arts master. He uses a man powered flying machine and shoots bullets and fireworks. Part of his motivation is finding the wishing mirror to resurect his dead lover.</td>
 </tr>
 </table>
 
