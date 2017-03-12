@@ -16,7 +16,7 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <tr>
 <td><img src="http://www.hardcoregaming101.net/gunbird/character-ash.jpg" alt="ash" width="600" height="100"/></td>
 <td>Ash</td>
-<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies and his charged shot is a huge ball of energy. He is the fastest character in the game and he also hits the hardest, but his bomb isn't instantaneous, unlike the other characters' bombs. He is voiced by Ryōtarō Okiayu.</td>
+<td>Ash is a pedophile 28 year old German inventor. He flies through the air wearing a jetpack and shoots ring shapped lasers with a ray gun at the enemies. His motivations, like with every character, depend an with who he is going with.  He is voiced by Ryōtarō Okiayu.</td>
 </tr>
 
 <tr>
