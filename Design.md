@@ -1303,22 +1303,13 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_12_Stone_Robot.png" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Robot</td>
 <td>-</td>
-<td>10.000</td>
+<td>8.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_13_Stone_Sphere.png" alt="valnus" width="75" height="75"/></td>
-<td>BOSS 2: Stone Robot</td>
-<td>-</td>
-<td>10.000</td>
-<td>?</td>
-<td>1 Power-Up</td>
-</tr>
-
-<tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_15_Skull.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS 2: Stone Sphere</td>
 <td></td>
 <td>10.000</td>
@@ -1328,9 +1319,18 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_14_Stone_Eye.png" alt="valnus" width="75" height="75"/></td>
-<td>BOSS 2: Stone Eye</td>
+<td>BOSS 3: Stone Eye</td>
 <td>-</td>
 <td>10.000</td>
+<td>?</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_14_Stone_Eye.png" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 3: Skull</td>
+<td>This boss shoots lots of pellets really quickly in two diferent patterns: in two lines directly forward and forward in a circular pattern.</td>
+<td>6.000</td>
 <td>?</td>
 <td>1 Power-Up</td>
 </tr>
