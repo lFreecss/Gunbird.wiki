@@ -50,16 +50,19 @@ You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/m
 The mine is a level represented as a traditional workplace using a variety of shades of brown and adding sprites of workers to the map. As we mentioned before, this level also have steampunk machines theme.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png).
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-16.png)
 ### **Ocean**
 
 On a level related to the ocean couldn't miss the different blue colors representing the sea. The map is set in a maritime fortress where you can also see colors as gray and brown for machines.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sea/Background/Background%20Sea.png).
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-18.png)
 ### **Town**
 
 This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area.In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
+<br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-20.png)
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
 
