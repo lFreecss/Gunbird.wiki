@@ -262,7 +262,17 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 ![](http://www.vgmuseum.com/end/arcade/b/gbyuannang-tetsu5.png)
 <br>[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 # **Analysis of each level**
+2.1. [Enemies](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+2.2. [Items](https://github.com/lFreecss/Gunbird/wiki/Design#items)<br>
 ##Enemies
+2.1.1. [Jungle Level](https://github.com/lFreecss/Gunbird/wiki/Design#jungle-level)<br>
+2.1.2. [Castle Level](https://github.com/lFreecss/Gunbird/wiki/Design#castle-level)<br>
+2.1.3. [Town Level](https://github.com/lFreecss/Gunbird/wiki/Design#town-level)<br>
+2.1.4. [Mine Level](https://github.com/lFreecss/Gunbird/wiki/Design#mine-level)<br>
+2.1.5. [Ocean Level](https://github.com/lFreecss/Gunbird/wiki/Design#ocean-level)<br>
+2.1.6. [Outside Ruins Level](https://github.com/lFreecss/Gunbird/wiki/Design#outside-ruins)<br>
+2.1.7. [Inside Ruins Level](https://github.com/lFreecss/Gunbird/wiki/Design#inside-ruins)<br>
+2.1.8. [The Sanctuary (Final Level)](https://github.com/lFreecss/Gunbird/wiki/Design#the-sanctuary-final-level)<br>
 ###Jungle Level
 
 <table>
