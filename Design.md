@@ -795,7 +795,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src=" " alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_05_Turret_Tower.png" alt="valnus" width="75" height="75"/></td>
 <td>Turret Tower</td>
 <td>2.000</td>
 <td>50</td>
@@ -1093,7 +1093,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Inside_Ruins_06_Coffin.png" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS 2: Coffin</td>
 <td>0</td>
 <td>60</td>
