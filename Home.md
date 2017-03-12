@@ -34,3 +34,11 @@ _**QA**: Victor Tirado_
 * [Audio](https://github.com/lFreecss/Gunbird/wiki/Audio)
 
 * [Art](https://github.com/lFreecss/Gunbird/wiki/Art)
+
+## **References**
+
+https://en.wikipedia.org/wiki/Gunbird 
+http://www.hardcoregaming101.net/gunbird/gunbird.htm
+http://www.vgmuseum.com/end/arcade/b/gb.htm
+http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm
+https://hiveminer.com/flickr_hvmnd.cgi?method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
