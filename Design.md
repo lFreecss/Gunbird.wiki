@@ -344,7 +344,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Jungle_14_Flying%20Fortress_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Fortress (Phase 1)</td>
-<td>-</td>
+<td>0</td>
 <td>90</td>
 <td>-</td>
 </tr>
@@ -461,7 +461,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_10_Vase.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Vase</td>
-<td>-</td>
+<td>0</td>
 <td>12</td>
 <td>1 Coin</td>
 </tr>
@@ -477,7 +477,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_12_Robot_Knight_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot Kinght (Phase 1)</td>
-<td>-</td>
+<td>0</td>
 <td>400</td>
 <td>-</td>
 </tr>
@@ -493,7 +493,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Castle_14_Robot_Knight_Shield.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Robot Knight (Shield)</td>
-<td>-</td>
+<td>0</td>
 <td>100</td>
 <td>2 Power-Up</td>
 </tr>
@@ -928,7 +928,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_04_Small_Statue.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Small Statue</td>
 <td>?</td>
 <td>?</td>
@@ -936,7 +936,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 <tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_04_Small_Statue.PNG" alt="valnus" width="75" height="75"/></td>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_05_Pilar_Machinegun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Pilar Machinegun</td>
 <td>1.000</td>
 <td>10</td>
