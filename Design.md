@@ -1553,10 +1553,3 @@ He starts shooting two long lasers in his unupgraded normal shot, following with
 The controls for this game are simple. You got a stick in the arcade machine to move in any direction, a "fire" button for executing the normal shots when being pressed once, and executing a charged shot when being held and released, and "bomb" button for throwing bombs. As it can be seen in the photo below, this game can be played cooperatively, being the controls for the second player exactly the same as player one's controls, but his charged shot and bomb are really slow.
 
 ![](https://farm6.static.flickr.com/5785/23521709783_80b8ae6e6f_b.jpg)
-(John) Fonts:
-
-https://en.wikipedia.org/wiki/Gunbird <br>
-http://www.hardcoregaming101.net/gunbird/gunbird.htm<br>
-http://www.vgmuseum.com/end/arcade/b/gb.htm<br>
-http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm<br>
-https://hiveminer.com/flickr_hvmnd.cgi?method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic<br>
