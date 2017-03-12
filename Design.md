@@ -74,7 +74,7 @@ The game's plotline is diferent with every character of the game and there are t
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative-Structure-1.gif)
 ![](https://raw.githubusercontent.com/lFreecss/Gunbird/ab0a1c5d1472f998d5c6ef42eb966e235b09152c/Narrative%20Structure/Narrative%20Structure%202.PNG)
-#Endings:
+###Endings:
 * [Ash's endings](https://github.com/lFreecss/Gunbird/wiki/Design#ashs-endings)  
 * [Marion's endings](https://github.com/lFreecss/Gunbird/wiki/Design#marions-endings) 
 * [Valnus' endings](https://github.com/lFreecss/Gunbird/wiki/Design#valnus-endings) 
@@ -99,7 +99,7 @@ If the player chooses "Make me smarter", Atler, the genie, gives Ash the ability
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-3.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-5.png)
 ![](http://www.vgmuseum.com/end/arcade/b/gbash1-8.png)
-[Return to "Endings"]()
+[Return to "Endings"](https://github.com/lFreecss/Gunbird/wiki/Design#endings)
 ### Ending 2
 If the player chooses "Meet a beautiful woman", the genie transforms himself into a woman to mate with Ash.
 
