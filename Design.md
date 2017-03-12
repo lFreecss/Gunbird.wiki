@@ -1180,64 +1180,73 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Flying Breastplate</td>
-<td>?</td>
-<td>?</td>
+<td>500</td>
+<td>4</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Big Statue</td>
-<td>?</td>
-<td>?</td>
+<td>2.000</td>
+<td>16</td>
 <td>2 Power-Up or 1 Bomb</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
-<td>MIDBOSS: The Trump Robot (Machine Gun 1)</td>
-<td>?</td>
-<td>?</td>
+<td>MIDBOSS: The Trump Robot (Phase 1)</td>
+<td>5.000</td>
+<td>170</td>
+<td>-</td>
+</tr>
+
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS: The Trump Robot (Phase 2)</td>
+<td>5.000</td>
+<td>170</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
-<td>MIDBOSS: The Trump Robot (Machine Gun 2)</td>
-<td>?</td>
-<td>?</td>
+<td>MIDBOSS: The Trump Robot (Phase 3)</td>
+<td>5.000</td>
+<td>170</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
-<td>MIDBOSS: The Trump Robot (Machine Gun 3)</td>
-<td>?</td>
-<td>?</td>
+<td>MIDBOSS: The Trump Robot (Phase 4)</td>
+<td>5.000</td>
+<td>170</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
-<td>MIDBOSS: The Trump Robot (Machine Gun 4)</td>
-<td>?</td>
-<td>?</td>
+<td>MIDBOSS: The Trump Robot (Phase 5)</td>
+<td>10.000</td>
+<td>170</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src=" " alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Trump Robot (Helix)</td>
-<td>?</td>
-<td>?</td>
+<td>500</td>
+<td>10</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_06_Dock_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Pedestal</td>
-<td>?</td>
-<td>?</td>
+<td>10.000</td>
+<td>165</td>
 <td>-</td>
 </tr>
 
@@ -1245,31 +1254,31 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_07_Dock_Building.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler</td>
 <td>32.000</td>
-<td>?</td>
+<td>350</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Pointed Stone)</td>
-<td>?</td>
-<td>?</td>
+<td>5.000</td>
+<td>255</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Prism)</td>
-<td>?</td>
-<td>?</td>
+<td>0</td>
+<td>170</td>
 <td>-</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Atler (Magic Bird)</td>
-<td>?</td>
-<td>?</td>
+<td>2.000</td>
+<td>20</td>
 <td>?</td>
 </tr>
 
