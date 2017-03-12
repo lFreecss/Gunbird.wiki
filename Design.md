@@ -1480,6 +1480,14 @@ When Valnus triggers in his normal shot, he starts shooting four blue lasers. In
 <img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/Valnus_06.gif" alt="coin" width="145" height="205"/>
 ###Yuan Nang:
 Yuan Nang’s normal shot without any uprades shoots two green lasers. The normal shot with one upgrade shoots three lasers, and it can shoot up until six lasers and two blue swords in the final upgrade. When Yuan Nang activates her charged shot, she flings forward her stuff, and when she releases her bomb, she sends a lot of clones of herself flying through the whole screen. Because of her raw power, she is a very good character for new players.
+<br><br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_01.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_02.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_03.gif" alt="coin" width="145" height="205"/>
+<br>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_04.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_05.gif" alt="coin" width="145" height="205"/>
+<img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Character%20Shots/YungNang_06.gif" alt="coin" width="145" height="205"/>
 ###Tetsu:
 He starts shooting two long lasers in his unupgraded normal shot, following with four lasers in his first upgrade, eight in his second upgrade, up to ten lasers at a time and two to four missiles that launch straight forward, in his final upgrade. His bomb are four streams of fire that move really slow and his charged shot fires five fireworks at once.
 
