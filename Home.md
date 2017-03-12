@@ -38,7 +38,22 @@ _**QA**: Victor Tirado_
 ## **References**
 
 https://en.wikipedia.org/wiki/Gunbird 
+
 http://www.hardcoregaming101.net/gunbird/gunbird.htm
+
 http://www.vgmuseum.com/end/arcade/b/gb.htm
+
 http://www.world-of-arcades.net/1945/Gunbird/itemsandscores.htm
-https://hiveminer.com/flickr_hvmnd.cgi?method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
+
+https://www.arcade-museum.com/game_detail.php?game_id=8044
+
+http://www.gamesdatabase.org/game/arcade/gunbird
+
+http://www.giantbomb.com/gunbird/3030-33339/
+
+http://www.system16.com/hardware.php?id=810&gid=2321#2321
+
+www.world-of-arcades.net/1945/Gunbird/Gunbird.htm
+
+https://hiveminer.com/flickr_hvmnd.cgi?
+method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
