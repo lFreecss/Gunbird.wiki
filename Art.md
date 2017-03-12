@@ -20,8 +20,8 @@ You can check the map of this
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
 ### **Inside Ruins**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
 ### **Final Level: The Sanctuary**
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
