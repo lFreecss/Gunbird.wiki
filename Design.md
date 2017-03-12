@@ -1156,25 +1156,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 </tr>
 
-<tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_15_Pterodactile_Robot.PNG" alt="valnus" width="75" height="75"/></td>
-<td>BOSS: Goldem Flying Totem (Phase 3)</td>
-<td>?</td>
-<td>?</td>
-<td>-</td>
-</tr>
-
-<tr>
-<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_16_Pterodactile_Robot_Wing.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Stone Cube</td>
-<td>?</td>
-<td>?</td>
-<td>-</td>
-</tr>
-
 </table>
 
-##Shrine (Final Level)
+##The Sanctuary (Final Level)
 
 ##Items:
 <table>
