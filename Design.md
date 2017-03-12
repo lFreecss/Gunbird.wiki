@@ -1075,7 +1075,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>This machinegun shoots several pellets at the player from a pilar.</td>
 <td>1.000</td>
 <td>10</td>
-<td>-</td>
+<td>Sometimes 1 Coin</td>
 </tr>
 
 <tr>
