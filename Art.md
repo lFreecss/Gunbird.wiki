@@ -37,6 +37,9 @@ On a level related to the ocean couldn't miss the different blue colors represen
 
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sea/Background/Background%20Sea.png).
 ### **Town**
+
+This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area.In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
+
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
