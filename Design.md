@@ -1251,7 +1251,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Magic Pointed Stone</td>
+<td>BOSS: Atler (Magic Pointed Stone)</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -1259,7 +1259,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Magic Prism</td>
+<td>BOSS: Atler (Magic Prism)</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -1267,7 +1267,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Magic Bird</td>
+<td>BOSS: Atler (Magic Bird)</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
