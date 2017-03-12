@@ -845,7 +845,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_10_Flying_Core.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Core</td>
-<td>When the previous boss is defeated this humanoid robot appears, that shoots at the player in various patterns. </td>
+<td>When the previous boss is defeated, this humanoid robot appears. It shoots at the player in various patterns. </td>
 <td>15.000</td>
 <td>470</td>
 <td>-</td>
@@ -855,7 +855,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Mine_11_Flying_Bomb.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Bomb</td>
-<td>Bomb that the flying core releases when he goes under the player. They shoot one slow bullet at a time.</td>
+<td>Bomb that the flying core releases when he goes under the player. It shoots one slow bullet at a time.</td>
 <td>500</td>
 <td>4</td>
 <td>-</td>
@@ -1036,7 +1036,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_01_Drone.PNG" alt="balloon" width="75" height="75"/></td>
 <td>Drone</td>
-<td>DESCRIPTION</td>
+<td>Small machine that appears from the top of the screen, shoots a pellet at the player and goes away offscreen.</td>
 <td>200</td>
 <td>2</td>
 <td>-</td>
@@ -1045,7 +1045,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_02_Balloon.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Balloon</td>
-<td>DESCRIPTION</td>
+<td>Weak enemy that shoots four bullets and moves forward at a slow pace.</td>
 <td>500</td>
 <td>25</td>
 <td>1 Power-Up</td>
@@ -1054,7 +1054,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Rotating Turret</td>
-<td>DESCRIPTION</td>
+<td>Small turret that stand still and spins to the character location shooting one slow bullet at a time.</td>
 <td>500</td>
 <td>2</td>
 <td>-</td>
@@ -1063,16 +1063,16 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_04_Small_Statue.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Small Statue</td>
-<td>DESCRIPTION</td>
+<td>Statue that gives a coin to the player when destroyed.</td>
 <td>500</td>
 <td>?</td>
-<td>-</td>
+<td>coin</td>
 </tr>
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_05_Pilar_Machinegun.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Pilar Machinegun</td>
-<td>DESCRIPTION</td>
+<td>This machinegun shoots several pellets at the player from a pilar.</td>
 <td>1.000</td>
 <td>10</td>
 <td>-</td>
@@ -1081,7 +1081,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_06_Pilar.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Pilar</td>
-<td>DESCRIPTION</td>
+<td>Pilar that doesn't give any bonus to the player.</td>
 <td>800</td>
 <td>18</td>
 <td>-</td>
@@ -1090,7 +1090,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_07_Claude_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Claude's Robot</td>
-<td>DESCRIPTION</td>
+<td>A robot piloted by Claude from The Trump, which has two gatlings to shoot at the player.</td>
 <td>6.000</td>
 <td>92</td>
 <td>1 Bomb</td>
@@ -1099,7 +1099,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_08_Armored_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Armored Robot</td>
-<td>DESCRIPTION</td>
+<td>Slow strong robot, that shots a lot of bullets at the player.</td>
 <td>4.000</td>
 <td>88</td>
 <td>1 Power-Up</td>
@@ -1108,7 +1108,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_09_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
 <td>Torpedo</td>
-<td>DESCRIPTION</td>
+<td>It moves quickly forward, but it doesn't shoot bullets and it's somewhat easy to avoid.</td>
 <td>200</td>
 <td>5</td>
 <td>-</td>
@@ -1117,7 +1117,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_10_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: Ace's Airship</td>
-<td>DESCRIPTION</td>
+<td>This airship shoots a lot of pellets directly at the player.</td>
 <td>5.000</td>
 <td>?</td>
 <td>-</td>
@@ -1126,7 +1126,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_11_Claude_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: Claude's Airship</td>
-<td>DESCRIPTION</td>
+<td>This airship shoots pellets in every direction.</td>
 <td>5.000</td>
 <td>?</td>
 <td>-</td>
@@ -1135,7 +1135,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_12_The_Boss_Airship.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Boss Airship</td>
-<td>DESCRIPTION</td>
+<td>She shoots pellets forward and releases her rocket arms at the end of the fight.</td>
 <td>5.000</td>
 <td>?</td>
 <td>-</td>
@@ -1144,7 +1144,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_13_The_Boss_Airship_Rocket.PNG" alt="valnus" width="75" height="75"/></td>
 <td>MIDBOSS: The Boss Airship (Rocket)</td>
-<td>DESCRIPTION</td>
+<td>The rocket arms of the boss' airship shoot pellets at every direction except forward.</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -1153,7 +1153,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_14_Flying_Totem_Phase_1.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Totem (Phase 1)</td>
-<td>DESCRIPTION</td>
+<td>This boss interrupts the fight with the Trump and shoots big pellets at the player.</td>
 <td>10.000</td>
 <td>?</td>
 <td>-</td>
@@ -1162,7 +1162,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_15_Flying_Totem_Phase_2.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Flying Totem (Phase 2)</td>
-<td>DESCRIPTION</td>
+<td>Two little flying totems that apear when the big one is defeated.</td>
 <td>7.000</td>
 <td>?</td>
 <td>-</td>
@@ -1171,7 +1171,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_16_Golden_Flying_Totem.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Golden Flying Totem (Phase 3)</td>
-<td>DESCRIPTION</td>
+<td>The flying totem comes back after the phase two with more firepower and little cubes that he summons.</td>
 <td>10.000</td>
 <td>?</td>
 <td>-</td>
@@ -1180,7 +1180,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Outside_Ruins_17_Golden_Flying_Totem_Stone_Cube.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Golden Flying Totem (Stone Cube)</td>
-<td>DESCRIPTION</td>
+<td>This cubes launch forward into the player.</td>
 <td>500</td>
 <td>20</td>
 <td>-</td>
