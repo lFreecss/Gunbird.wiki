@@ -11,9 +11,9 @@ You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree
 ### **Castle**
 You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png)
 ### **Jungle**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png)
 ### **Mine**
-You can check the map of this
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png)
 ### **Ocean**
 You can check the map of this
 ### **Town**
