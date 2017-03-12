@@ -3,6 +3,9 @@
 3. [Gameplay](https://github.com/lFreecss/Gunbird/wiki/Design#gameplay)
 
 # **Narrative Structure**
+1.1. [https://github.com/lFreecss/Gunbird/wiki/Design#characters](Characters)
+1.2. [Non playable characters](https://github.com/lFreecss/Gunbird/wiki/Design#non-playable-characters)
+1.3. Endings
 ## **Characters**
 Gunbird has five diferent playable characters with their own abilities, motivations and personality.
 
