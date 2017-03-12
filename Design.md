@@ -969,7 +969,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Ace's Airship</td>
+<td>MIDBOSS: Ace's Airship</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -977,7 +977,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
-<td>Claude's Airship</td>
+<td>MIDBOSS: Claude's Airship</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -985,7 +985,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_11_Ship_Turret.PNG" alt="valnus" width="75" height="75"/></td>
-<td>The Boss Airship</td>
+<td>MIDBOSS: The Boss Airship</td>
 <td>?</td>
 <td>?</td>
 <td>-</td>
@@ -993,7 +993,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_12_Ship_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
-<td>The Boss Airship (Rocket)</td>
+<td>MIDBOSS: The Boss Airship (Rocket)</td>
 <td>2.000</td>
 <td>28</td>
 <td>-</td>
@@ -1017,6 +1017,147 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 <tr>
 <td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_15_Pterodactile_Robot.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Golden Flying Totem (Phase 3)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_16_Pterodactile_Robot_Wing.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS: Golden Flying Totem (Stone Cube)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+</table>
+
+##Inside Ruins
+
+<table>
+<tr>
+<td>IMAGE</td>
+<td>NAME</td>
+<td>SCORE</td>
+<td>HIT POINTS</td>
+<td>ITEM</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_01_Balloon.PNG" alt="balloon" width="75" height="75"/></td>
+<td>Weak Defense Pilars</td>
+<td>1.000</td>
+<td>8</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_02_Torpedo.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS 1: Defense Pilars</td>
+<td>?</td>
+<td>?</td>
+<td>2 Power-Up or 1 Bomb and 1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_03_Rotating_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Flying Mines</td>
+<td>800</td>
+<td>10</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_04_Boat.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Shooting Wall</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src=" " alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS 2: Strong Pilar</td>
+<td>2.000</td>
+<td>33</td>
+<td>1 Power-Up</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_06_Dock_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS 2: Coffin</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_07_Dock_Building.PNG" alt="valnus" width="75" height="75"/></td>
+<td>MIDBOSS 2: Flame Skull</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_08_Ace_Airship.PNG" alt="valnus" width="75" height="75"/></td>
+<td>Rotating Stone</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_09_Flying_Gunner.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 1: Dragon Stone Head</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_10_Drone.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 2: Stone Fish</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_11_Ship_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 2: Stone Fish (Stone)</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_12_Ship_Cannon.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 3: Skull</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_13_Ship_Shooting_Pole.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 3: Little Skulls</td>
+<td>?</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_14_Main_Turret.PNG" alt="valnus" width="75" height="75"/></td>
+<td>BOSS 4: Dragon</td>
+<td>10.000</td>
+<td>?</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Enemies%20Level/Ocean_15_Pterodactile_Robot.PNG" alt="valnus" width="75" height="75"/></td>
 <td>BOSS: Goldem Flying Totem (Phase 3)</td>
 <td>?</td>
 <td>?</td>
@@ -1032,8 +1173,6 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-
-##Shrine
 
 ##Shrine (Final Level)
 
