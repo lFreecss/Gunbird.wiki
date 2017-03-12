@@ -55,5 +55,4 @@ http://www.system16.com/hardware.php?id=810&gid=2321#2321
 
 www.world-of-arcades.net/1945/Gunbird/Gunbird.htm
 
-https://hiveminer.com/flickr_hvmnd.cgi?
-method=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
+https://hiveminer.com/flickr_hvmnd.cgimethod=GET&search_type=Tags&noform=t&search_domain=Tags&sort=Interestingness&photo_number=50&textinput=bezel,classic&tag_mode=all&page=2&sorting=Interestingness&photo_type=250&originput=bezel,classic
