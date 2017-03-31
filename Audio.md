@@ -2,9 +2,9 @@ In the following link you can find the folder with all the music tracks, voices 
 
 To extract all the audio we have used the program BridgeM1 that allows to extract the audio files of the roms from the emulator MAME.
 
-[Audio in .WAV](https://github.com/lFreecss/Gunbird/tree/master/Audio%20WAV)
+[Audio in .WAV](https://github.com/lFreecss/Gunbird/tree/master/Gunbird_Audio/Audio%20WAV)
 
-[Audio in .OGG](https://github.com/lFreecss/Gunbird/tree/master/Audio%20OGG) 
+[Audio in .OGG](https://github.com/lFreecss/Gunbird/tree/master/Gunbird_Audio/Audio%20OGG) 
 
 ## **Music**
 
