@@ -28,8 +28,7 @@ _Promotion Material_
 # **Sprites**
 In order to get the sprites we used the program [VirtualDub](http://www.virtualdub.org/) combined with [Paint.NET](http://www.getpaint.net/index.html) to transform files into .png
 
-You can check all of the sprites [here]
-(https://github.com/lFreecss/Gunbird/tree/master/Gunbird_ART/Gunbird_SPRITES)
+You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree/master/Gunbird_ART/Gunbird_SPRITES)
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 First of all, when we have chosen a character, the system randomly selects one of the **five** possible maps. During the game, we will only play in a total of **four**, chosen at random.
