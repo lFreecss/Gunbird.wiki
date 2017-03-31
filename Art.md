@@ -28,7 +28,8 @@ _Promotion Material_
 # **Sprites**
 In order to get the sprites we used the program [VirtualDub](http://www.virtualdub.org/) combined with [Paint.NET](http://www.getpaint.net/index.html) to transform files into .png
 
-You can check all of the sprites [here](https://github.com/lFreecss/Gunbird/tree/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES)
+You can check all of the sprites [here]
+(https://github.com/lFreecss/Gunbird/tree/master/Gunbird_ART/Gunbird_SPRITES)
 # **Level Art**
 ## **Magic Mirror Pieces: First Four Random Levels**
 First of all, when we have chosen a character, the system randomly selects one of the **five** possible maps. During the game, we will only play in a total of **four**, chosen at random.
@@ -37,48 +38,48 @@ First of all, when we have chosen a character, the system randomly selects one o
 
 In this map you can see two different parts. On the one hand, the exterior area of the castle, where colors such as green vegetation and the blue of the river and the lake stand out. On the other hand, when we are already inside the fortress of the castle, colors like gray and rosybrown stand out. Adding the theme of knights of the sprites, it's a level that represents the security of a fortress.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Castle/Background/Background%20Sprite%20Sea.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-01.png)
 ### **Jungle**
 
 The combination of jungle with the steampunk machinery represent the overexploitation of a landscape by humans where predominate green vegetation and brown asphalt. It maintains a good balance of representation of a different level in comparison to the town. A place where humans don't live but where they are.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Forest/Background/Background%20Sprite%20Forest(CD).png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-06.png)
 ### **Mine**
 
 The mine is a level represented as a traditional workplace using a variety of shades of brown and adding sprites of workers to the map. As we mentioned before, this level also have steampunk machines theme.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Mine/Background/Background%20Sprite%20Mine.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-16.png)
 ### **Ocean**
 
 On a level related to the ocean couldn't miss the different blue colors representing the sea. The map is set in a maritime fortress where you can also see colors as gray and brown for machines.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sea/Background/Background%20Sea.png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Sea/Background/Background%20Sea.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-18.png)
 ### **Town**
 
 This level represents a chase or a race in a train. The map is divided in two parts: The town zone and the train area. In the first zone we see a very basic color palette of brown and gray representing stone structures and, in the second area, the colors are expanded to see some green vegetation or terracotta color.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Train/Background/Background%20Sprite%20Train(CD).png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-20.png)
 ## **Make your wish come true: The Three Final Levels**
 ### **Outside Ruins**
 
 The level is set in the Maya temples, located on the outskirts of the villages. It uses mainly a combination of gray and green to represent a building in uniformity with the nature and brown ahead towards the entrance to the temple.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Ruins/Background/Background%20Ruins.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-09.png)
 ### **Inside Ruins**
 
 Inside the temple the color doesn't change much from the outside. The building continues to blend gray and green but applies darker colors to express depth.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Sanctuary/Background/Background%20temple%20(dragon).png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-08.png)
 ### **Final Level: The Sanctuary**
 
 As a difference from the previous map, in the sanctuary we can observe a great variety of colors trying to transmit our closeness towards the end of the game. There are a large variety of browns for different temple halls; orange, red and velvet red for lava anb blue lapislazuli to represent the final hallway.
 
-You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Wiki%20Files/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
+You can check the map of this [level](https://github.com/lFreecss/Gunbird/blob/master/Gunbird_ART/Gunbird_SPRITES/Maps/Atler/Background/Background%20final%20level.png).
 <br><br>![](http://www.hardcoregaming101.net/gunbird/gunbird1-04.png)
