@@ -583,7 +583,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### Town Level
 
@@ -752,7 +754,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### Mine Level
 
@@ -867,7 +871,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### Ocean level
 
@@ -1026,7 +1032,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### Outside Ruins
 
@@ -1194,7 +1202,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### Inside Ruins
 
@@ -1371,7 +1381,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ### The Sanctuary (Final Level)
 
@@ -1504,7 +1516,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+<br>
 
 ## Items:
 <table>
