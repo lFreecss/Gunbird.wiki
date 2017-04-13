@@ -439,7 +439,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 <td>-</td>
 </tr>
 
-</table><br>
+</table>
 [Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
 
 ### Castle Level
@@ -581,7 +581,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
 ### Town Level
 
 <table>
@@ -750,7 +751,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 
 </table>
 [Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
-###Mine Level
+
+### Mine Level
 
 <table>
 <tr>
@@ -863,8 +865,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
-###Ocean level
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+### Ocean level
 
 <table>
 <tr>
@@ -1021,8 +1024,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
-###Outside Ruins
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+### Outside Ruins
 
 <table>
 <tr>
@@ -1188,7 +1192,8 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
 ### Inside Ruins
 
 <table>
@@ -1364,8 +1369,9 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
-###The Sanctuary (Final Level)
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
+
+### The Sanctuary (Final Level)
 
 <table>
 <tr>
