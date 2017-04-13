@@ -440,7 +440,7 @@ In the cooperative ending of Yuan Nang and Tetsu, they wish for eternal life, bu
 </tr>
 
 </table>
-[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)
+[Return to "Enemies"](https://github.com/lFreecss/Gunbird/wiki/Design#enemies)<br>
 ### Castle Level
 
 <table>
