@@ -69,7 +69,8 @@ Gunbird has five diferent playable characters with their own abilities, motivati
 <td>Alter is the genie of the magic mirror. He is also the final boss of the game. He takes the wishes of the main characters quite literally, which leads to funny results.</td>
 </tr>
 </table>
-## **Game's plotline** <br>
+## **Game's plotline** 
+<br>
 The game's plotline is diferent with every character of the game and there are two endings for each character. In the cooperative mode of the game there are also alternative plotlines with every combination of two characters. The motivation of each character depends with the character they are going with or the final decision of the player.
 
 The plotline consists about the main characters obtaining the magic mirror with the intention to make a wish to the genie, stopping the Trump when they try to steal it from them.
