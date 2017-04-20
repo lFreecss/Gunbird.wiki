@@ -4,7 +4,6 @@
 4. [Controls](https://github.com/lFreecss/Gunbird/wiki/Design#controls)
 
 # **Narrative Structure**
-<br>
 1.1. [Characters](https://github.com/lFreecss/Gunbird/wiki/Design#characters)<br>
 1.2. [Non playable characters](https://github.com/lFreecss/Gunbird/wiki/Design#non-playable-characters)<br>
 1.3. [Game's Plotline](https://github.com/lFreecss/Gunbird/wiki/Design#games-plotline)
