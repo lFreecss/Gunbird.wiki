@@ -35,6 +35,8 @@ _**QA**: Victor Tirado_
 
 * [Art](https://github.com/lFreecss/Gunbird/wiki/Art)
 
+* [New Character](https://github.com/lFreecss/Gunbird/wiki/Own-Project:-New-Character)
+
 ## **References**
 
 https://en.wikipedia.org/wiki/Gunbird 
