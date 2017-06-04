@@ -1,4 +1,4 @@
-You can try our new character here [1.0](https://github.com/lFreecss/Gunbird/wiki/Art)
+You can try our new character here [1.0](https://github.com/lFreecss/Gunbird/releases/tag/1.0)
 
 Unzip the release folder and execute the .exe file (Contain a changelist README from the 1.0 version)
 
